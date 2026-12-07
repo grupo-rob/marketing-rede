@@ -121,20 +121,22 @@ ol.steps li::before{content:counter(s);position:absolute;left:16px;top:13px;widt
 ul.pl{list-style:none;padding:0}.pl li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--rule);padding:4px 0;margin:0;font-size:14px}.pl b{white-space:nowrap}
 .tl{grid-template-columns:120px 1fr}.tl.on{border:2px solid var(--olv)}.tl.on .dt{color:var(--olv)}
 @media (max-width:520px){.tl{grid-template-columns:1fr}}
+.ph{width:100%;border-radius:10px;display:block;margin:0 0 10px;aspect-ratio:4/3;object-fit:cover}.desc{background:var(--card-2);border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0 0}.jump{display:inline-block;margin-top:16px;background:#fff;color:#C8372D;font-weight:800;border-radius:999px;padding:8px 16px;text-decoration:none;position:relative}.alert{background:var(--warn-bg);border-left:4px solid var(--warn);border-radius:10px;padding:12px 14px;margin:0 0 14px}
 </style></head><body>
 <header class="hero"><div class="wrap">
 <img src="img/logo-olivers.svg" alt="Øliver's Pizza Artesanal">
 <div class="eyebrow">Øliver's + Coca-Cola® · delivery · 10 a 25/12</div>
 <h1>Natal com presente <em>no delivery.</em></h1>
 <p class="lede">Como a campanha funciona na sua loja: o que você recebe, o que vai em cada pedido e o que fazer quando o cliente ganha.</p>
+<a class="jump" href="#entregas-cardapio">Entregas pra Alline / T.I. subir nos cardápios →</a>
 </div></header>
 <main class="wrap">
 
 <section class="block"><h2>Cronograma da campanha</h2><p class="sub">Vale pros pedidos de delivery no iFood, no 99Food e no cardápio próprio.</p>
 <div class="timeline">
 <div class="tl on"><div class="dt">10/12<small>quinta</small></div><div><b>Começa a campanha: combos de Natal</b><br>Os combos de Natal entram no cardápio.</div></div>
-<div class="tl"><div class="dt">Até 13/12<small>domingo</small></div><div><b>Tickets nas lojas</b><br>Sua loja recebe os dois pacotes de Christmas Ticket. Guarde até segunda.</div></div>
-<div class="tl on"><div class="dt">14/12<small>segunda</small></div><div><b>Entram os Christmas Tickets</b><br>Os tickets começam a ir nos pedidos, presos à caixa da pizza.</div></div>
+<div class="tl"><div class="dt">09 a 12/12<small>qua a sáb</small></div><div><b>Tickets nas lojas</b><br>Sua loja recebe os dois pacotes de Christmas Ticket (veja a data prevista da sua loja na tabela abaixo). Guarde até o início da fase 2.</div></div>
+<div class="tl on"><div class="dt">13 ou 14/12<small>a confirmar</small></div><div><b>Entram os Christmas Tickets</b><br>Os tickets começam a ir nos pedidos, presos à caixa da pizza.</div></div>
 <div class="tl"><div class="dt">24/12<small>quinta</small></div><div><b>Lojas fechadas</b><br>Sem pedidos neste dia.</div></div>
 <div class="tl"><div class="dt">25/12<small>sexta</small></div><div><b>Último dia da campanha</b><br>Segue o funcionamento da sua loja no Natal.</div></div>
 <div class="tl"><div class="dt">15/01<small>sexta</small></div><div><b>Último dia pra usar os prêmios</b><br>Vale pro cupom e pros presentes do Mega Premiado.</div></div>
@@ -161,8 +163,8 @@ ul.pl{list-style:none;padding:0}.pl li{display:flex;justify-content:space-betwee
 </div></section>
 
 <section class="block"><h2>Quantos tickets sua loja recebe</h2><p class="sub">Eles chegam em dois pacotes, com os Mega Premiados já misturados.</p>
-<div class="scroll"><table class="tbl"><thead><tr><th>Unidade</th><th>Total</th><th>Pacote dos combos</th><th>Pacote dos outros pedidos</th></tr></thead><tbody><tr><td><b>Araruama</b></td><td><b>89</b></td><td>30</td><td>59</td></tr><tr><td><b>Cabo Frio</b></td><td><b>86</b></td><td>29</td><td>57</td></tr><tr><td><b>Copacabana</b></td><td><b>36</b></td><td>14</td><td>22</td></tr><tr><td><b>Itaipuaçu</b></td><td><b>30</b></td><td>11</td><td>19</td></tr><tr><td><b>Lapa</b></td><td><b>44</b></td><td>17</td><td>27</td></tr><tr><td><b>Maricá</b></td><td><b>68</b></td><td>24</td><td>44</td></tr><tr><td><b>Niterói</b></td><td><b>101</b></td><td>34</td><td>67</td></tr><tr><td><b>São Gonçalo + Alcântara</b></td><td><b>91</b></td><td>34</td><td>57</td></tr></tbody></table></div>
-<p class="fine" style="margin-top:12px">São Gonçalo e Alcântara recebem juntas.</p></section>
+<div class="scroll"><table class="tbl"><thead><tr><th>Unidade</th><th>Chegada prevista</th><th>Total</th><th>Pacote dos combos</th><th>Pacote dos outros pedidos</th></tr></thead><tbody><tr><td><b>Araruama</b></td><td>qui 10/12</td><td><b>89</b></td><td>30</td><td>59</td></tr><tr><td><b>Cabo Frio</b></td><td>qui 10/12</td><td><b>86</b></td><td>29</td><td>57</td></tr><tr><td><b>Copacabana</b></td><td>sáb 12/12</td><td><b>36</b></td><td>14</td><td>22</td></tr><tr><td><b>Itaipuaçu</b></td><td>sex 11/12</td><td><b>30</b></td><td>11</td><td>19</td></tr><tr><td><b>Lapa</b></td><td>sáb 12/12</td><td><b>44</b></td><td>17</td><td>27</td></tr><tr><td><b>Maricá</b></td><td>sex 11/12</td><td><b>68</b></td><td>24</td><td>44</td></tr><tr><td><b>Niterói</b></td><td>qua 09/12</td><td><b>101</b></td><td>34</td><td>67</td></tr><tr><td><b>São Gonçalo + Alcântara</b></td><td>sex 11/12</td><td><b>91</b></td><td>34</td><td>57</td></tr></tbody></table></div>
+<p class="fine" style="margin-top:12px">São Gonçalo e Alcântara recebem juntas. As datas de chegada são previsão e podem mudar.</p></section>
 
 <section class="block"><h2>O que cada ticket dá</h2><p class="sub">Os dois são iguais na frente. A diferença está no verso.</p>
 <div class="two">
@@ -192,6 +194,18 @@ ul.pl{list-style:none;padding:0}.pl li{display:flex;justify-content:space-betwee
 <section class="block"><h2>Códigos do Mega e rodízio</h2><p class="sub">O rodízio do Mega Premiado pode ser usado em qualquer uma das 5 lojas com salão.</p>
 <div class="scroll"><table class="tbl"><thead><tr><th>Unidade</th><th>Códigos do Mega</th><th>Recebe rodízio</th></tr></thead><tbody><tr><td><b>Araruama</b></td><td>ARA 01 a 05</td><td><span class=yes>Sim</span></td></tr><tr><td><b>Cabo Frio</b></td><td>CABO 01 a 05</td><td><span class=yes>Sim</span></td></tr><tr><td><b>Copacabana</b></td><td>COPA 01 a 05</td><td>Não</td></tr><tr><td><b>Itaipuaçu</b></td><td>ITA 01 a 05</td><td>Não</td></tr><tr><td><b>Lapa</b></td><td>LAPA 01 a 05</td><td>Não</td></tr><tr><td><b>Maricá</b></td><td>MARI 01 a 05</td><td><span class=yes>Sim</span></td></tr><tr><td><b>Niterói</b></td><td>NITE 01 a 05</td><td><span class=yes>Sim</span></td></tr><tr><td><b>São Gonçalo + Alcântara</b></td><td>SG 01 a 05 · ALC 01 a 05</td><td><span class=yes>Sim, em São Gonçalo</span></td></tr></tbody></table></div>
 <p class="fine" style="margin-top:12px">Em breve, o rodízio também vale na Região Oceânica.</p></section>
+
+<section class="block" id="entregas-cardapio"><h2>Entregas pra Alline / T.I. subir nos cardápios</h2><p class="sub">iFood, 99Food e cardápio próprio de todas as lojas.</p>
+<div class="card" style="margin-bottom:14px"><h4>Categoria</h4><div class="desc">Especial de Natal Øliver's + Coca-Cola</div>
+<p style="margin-top:10px"><b>Fotos no tamanho de cada plataforma:</b> <a href="https://drive.google.com/drive/folders/1IXHDro88LyNFSdXlkfuNmb92q9jTipHe" target="_blank" rel="noopener">pasta no Drive</a>. Os arquivos já estão nomeados por plataforma (iFood, 99Food, Cardápio próprio).</p></div>
+<h3>1 · Ao subir os combos: foto e descrição</h3>
+<div class="three"><div class="card"><div class="when">Combo 1</div><img class="ph" src="img/combo-1.jpg" alt="Combo 1 de Natal com Coca-Cola 2L" loading="lazy"><div class="desc">Pizza média no sabor que você escolher + Coca-Cola 2L. O Natal Øliver's + Coca-Cola chegou pra deixar a sua mesa completa 🎄</div></div><div class="card"><div class="when">Combo 2</div><img class="ph" src="img/combo-2.jpg" alt="Combo 2 de Natal com Coca-Cola 2L" loading="lazy"><div class="desc">Pizza grande de Calabresa com Cebola Roxa + Rabanada pequena + Coca-Cola 2L. Salgada, doce e Coca gelada: o Natal inteiro num pedido só 🎄</div></div><div class="card"><div class="when">Combo 3</div><img class="ph" src="img/combo-3.jpg" alt="Combo 3 de Natal com Coca-Cola 2L" loading="lazy"><div class="desc">Pizza meio a meio de Camarão com Catupiry e 4 Queijos + Rabanada pequena + Coca-Cola 2L. Pra reunir a família em volta da mesa neste Natal 🎄</div></div></div>
+<h3 style="margin-top:26px">2 · Quando o ticket entrar: 13 ou 14/12 (a confirmar)</h3>
+<div class="alert"><b>A data será confirmada pelo marketing até qui 10/12.</b> Só faça esta troca depois do aviso.</div>
+<div class="card" style="margin-bottom:14px"><ol style="margin:0;padding-left:20px"><li><b>Trocar a foto</b> dos 3 combos pela versão com o Christmas Ticket: <a href="https://drive.google.com/drive/folders/1xXYoRp7oYpq698qJoLmiwk9DlBYU118q" target="_blank" rel="noopener">pasta no Drive</a>, também nomeada por plataforma.</li>
+<li><b>Acrescentar ao final da descrição</b> dos 3 combos:<div class="desc">🎟️ Cada pedido de combo leva 1 Christmas Ticket com presente, enquanto durarem os estoques. Alguns são Mega Premiados!</div></li></ol></div>
+<div class="three"><div class="card"><div class="when">Combo 1 · com ticket</div><img class="ph" src="img/combo-1-ticket.jpg" alt="Combo 1 de Natal com o Christmas Ticket" loading="lazy"></div><div class="card"><div class="when">Combo 2 · com ticket</div><img class="ph" src="img/combo-2-ticket.jpg" alt="Combo 2 de Natal com o Christmas Ticket" loading="lazy"></div><div class="card"><div class="when">Combo 3 · com ticket</div><img class="ph" src="img/combo-3-ticket.jpg" alt="Combo 3 de Natal com o Christmas Ticket" loading="lazy"></div></div>
+</section>
 
 <section class="block"><h2>Regras do Mega Premiado</h2>
 <div class="card"><p>Rodízio em Maricá, Araruama, Cabo Frio, Niterói e São Gonçalo (em breve, Região Oceânica), com o ticket em mãos. Reserva e pedido especial: só pela central. Cupom: só no site, em pedidos acima de R$ 180. Brinde pessoal e intransferível. Não acumula com outras promoções, não vale dinheiro e não pode ser duplicado. Fraude ou dados falsos cancelam o prêmio. Válido até 15/01/2027.</p></div></section>
