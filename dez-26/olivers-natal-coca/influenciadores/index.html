@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Natal Øliver's + Coca-Cola · guia pra parceiros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0606;--bg2:#160a0a;--card:#1d0f0e;--line:#3a1c1a;--gold:#e0a93b;--gold2:#f3c862;--red:#e41e2b;--wine:#7a0c14;--pine:#0f3d2a;--pine2:#1a5c3f;--cream:#f7eedd;--ink:#fbf6ee;--muted:#c9b8a6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Inter Tight",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px;position:relative}
+section{padding:84px 0;position:relative}
+.kicker{font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:12px}
+h2{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(2.3rem,5vw,3.5rem);font-weight:400;line-height:1.02;letter-spacing:-.01em;margin-bottom:18px}
+h2 em{font-style:italic;color:var(--gold2)}
+.lead{color:var(--muted);font-size:1.06rem;max-width:720px}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
+.snow i{position:absolute;top:-12px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx,20px),105vh)}}
+@media (prefers-reduced-motion:reduce){.snow{display:none}}
+.hero{min-height:92vh;display:flex;align-items:center;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(228,30,43,.55) 0%,rgba(122,12,20,.55) 35%,transparent 70%),radial-gradient(ellipse at 50% 120%,rgba(15,61,42,.7) 0%,transparent 60%),var(--bg);overflow:hidden}
+.lights{position:absolute;top:0;left:0;right:0;height:60px;display:flex;justify-content:space-around}
+.lights span{width:12px;height:18px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;margin-top:24px;animation:blink 2.4s ease-in-out infinite}
+.lights span:nth-child(3n){background:var(--gold2);box-shadow:0 0 16px var(--gold2);animation-delay:.4s}
+.lights span:nth-child(3n+1){background:var(--red);box-shadow:0 0 16px var(--red);animation-delay:.9s}
+.lights span:nth-child(3n+2){background:#3fd48a;box-shadow:0 0 16px #3fd48a;animation-delay:1.5s}
+@keyframes blink{50%{opacity:.35}}
+.hero .wrap{padding-top:100px;padding-bottom:80px}
+.tag{display:inline-block;border:1px solid var(--gold);color:var(--gold2);padding:7px 18px;border-radius:30px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:28px;background:rgba(10,6,6,.5)}
+.logos{display:flex;align-items:center;justify-content:center;gap:clamp(16px,4vw,34px);margin-bottom:26px}
+.logos .o{height:clamp(70px,13vw,112px);width:auto}.logos .c{height:clamp(34px,6.4vw,56px);width:auto}
+.logos .x{color:var(--gold2);font-size:clamp(1.4rem,3vw,2rem);font-weight:300}
+.hero h1{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(3rem,8.5vw,6rem);font-weight:400;line-height:.95;letter-spacing:-.015em}
+.hero h1 .g{color:var(--gold2);font-style:italic}
+.hero p{margin:26px auto 0;font-size:clamp(1rem,2.2vw,1.22rem);color:#efe3d2;max-width:680px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
+.pills a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:40px;background:rgba(255,255,255,.06);border:1px solid rgba(243,200,98,.35);color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
+.pills a:hover{background:rgba(243,200,98,.16)}
+.alt{background:var(--bg2)}
+.cal{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 14px;margin-top:40px;position:relative}
+.cal::before{content:"";position:absolute;top:22px;left:4%;right:4%;height:2px;background:linear-gradient(90deg,var(--pine2),var(--gold),var(--red))}
+.step{position:relative;padding-top:58px}
+.step .dot{position:absolute;top:9px;left:0;width:28px;height:28px;border-radius:50%;background:var(--bg);border:3px solid var(--gold)}
+.step.hl .dot{border-color:var(--red);background:var(--red)}
+.step .d{font-weight:700;color:var(--gold2);font-size:1.08rem}.step.hl .d{color:#ff5a64}
+.step h4{font-size:1rem;margin:4px 0 6px}.step p{color:var(--muted);font-size:.9rem}
+.combos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.combo{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.combo img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.combo .in{padding:22px 22px 24px}
+.combo .who{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:8px}
+.combo h4{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:1.6rem;line-height:1.05;margin-bottom:12px}
+.combo ul{list-style:none;display:grid;gap:6px;color:#eadfcf;font-size:.94rem}
+.combo li::before{content:"✦ ";color:var(--gold)}
+.price{margin-top:14px;font-family:"Instrument Serif",Georgia,serif;font-size:2rem;color:var(--gold2);line-height:1}
+.price small{display:block;font-family:"Inter Tight",sans-serif;font-size:.8rem;color:var(--muted);margin-bottom:4px}
+.price s{opacity:.7}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.photo{border-radius:24px;border:1px solid rgba(243,200,98,.35);box-shadow:0 30px 60px rgba(0,0,0,.55);width:100%;height:auto}
+.feature ul{list-style:none;display:grid;gap:12px;margin-top:24px}
+.feature li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.035);border:1px solid var(--line);padding:14px 18px;border-radius:14px}
+.feature li b{flex:none;font-size:1.25rem;line-height:1.3}.feature li span{color:#eadfcf;font-size:.96rem}
+.tks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.tk{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
+.tk.mega{border:2px solid var(--gold);background:linear-gradient(150deg,#3a0b0f,#1a0808);box-shadow:0 0 0 6px rgba(243,200,98,.08)}
+.tk .big{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(2rem,4vw,2.6rem);line-height:1;margin:8px 0 14px}
+.tk .big i{color:var(--gold2)}
+.tk ul{list-style:none;display:grid;gap:10px;margin-top:10px}
+.tk li{display:flex;gap:12px;align-items:flex-start;color:#eadfcf}.tk li b{flex:none}
+.badge{display:inline-block;background:var(--red);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:20px}
+.badge.o{background:var(--gold);color:#1a0d00}
+.ticketimg{max-width:560px;margin:34px auto 0;transform:rotate(-3deg);border-radius:14px;box-shadow:0 34px 70px rgba(0,0,0,.6)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;margin-top:34px;font-weight:700}
+.flow span{background:rgba(255,255,255,.05);border:1px solid var(--line);padding:12px 18px;border-radius:14px}
+.flow em{font-style:normal;color:var(--gold2);font-size:1.4rem}
+.atos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:42px}
+.ato{background:linear-gradient(170deg,#2a0d0f,#140808);border:1px solid rgba(243,200,98,.28);border-radius:22px;padding:26px 22px}
+.ato .n{font-family:"Instrument Serif",Georgia,serif;font-size:3rem;color:var(--gold2);font-style:italic;line-height:1}
+.ato h3{font-size:1.1rem;font-weight:700;margin:12px 0 8px}
+.ato p{color:var(--muted);font-size:.92rem}
+.ato .fala{margin-top:12px;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:1.15rem;color:#fff;line-height:1.25}
+.hooks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+.hook{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.hook q{display:block;font-family:"Instrument Serif",Georgia,serif;font-size:1.45rem;line-height:1.15;color:#fff;quotes:"“" "”"}
+.hook .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.hook .meta span{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:20px;background:rgba(243,200,98,.12);color:var(--gold2)}
+.hook .meta span.v{background:rgba(228,30,43,.18);color:#ff7a82}
+.hook .meta span.c{background:rgba(26,92,63,.35);color:#8fe0b5}
+.hook p{color:var(--muted);font-size:.9rem;margin-top:10px}
+.refs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.ref{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.ref .e{font-size:1.8rem}.ref h4{margin:10px 0 6px;font-size:1.02rem}.ref p{color:var(--muted);font-size:.9rem}
+.ref .y{display:inline-block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:4px}
+.seq{display:grid;gap:10px;margin-top:30px;counter-reset:s;list-style:none}
+.seq li{counter-increment:s;position:relative;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:14px 18px 14px 60px;color:#eadfcf}
+.seq li::before{content:counter(s);position:absolute;left:16px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#1a0d00;font-weight:700;display:grid;place-items:center}
+.seq li b{color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.box{border-radius:22px;padding:28px}
+.box h3{font-size:.95rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:16px}
+.box ul{list-style:none;display:grid;gap:10px}
+.box li{display:flex;gap:12px;align-items:flex-start}
+.yes{background:var(--cream);color:#1b1210}.yes h3{color:var(--pine)}
+.yes li i{flex:none;width:22px;height:22px;border-radius:50%;background:var(--pine2);color:#fff;font-style:normal;font-size:.72rem;font-weight:700;display:grid;place-items:center;margin-top:2px}
+.no{background:linear-gradient(160deg,#a50f1a,#6d0810 70%);color:#fff}.no h3{color:#ffd9d9}
+.no li i{flex:none;width:22px;height:22px;border-radius:50%;background:#fff;color:var(--wine);font-style:normal;font-size:.72rem;font-weight:700;display:grid;place-items:center;margin-top:2px}
+.legenda{margin-top:30px;background:var(--card);border:1px dashed var(--gold);border-radius:18px;padding:24px;color:#eadfcf;white-space:pre-line;font-size:.98rem}
+.copy{margin-top:12px;background:var(--gold);color:#1a0d00;border:none;font:inherit;font-weight:700;padding:12px 26px;border-radius:40px;cursor:pointer}
+.lojas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.lojas span{padding:10px 16px;border-radius:30px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:.92rem}
+.final{text-align:center;background:radial-gradient(ellipse at 50% 100%,rgba(228,30,43,.4),transparent 65%),var(--bg2)}
+.final h2{font-size:clamp(2.6rem,6vw,4.4rem)}.final .lead{margin:0 auto}
+.sign{margin-top:30px;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:1.7rem;color:var(--gold2)}
+footer{padding:36px 0 60px;text-align:center;color:#7d6a5b;font-size:.82rem}
+@media (max-width:900px){
+ section{padding:64px 0}
+ .combos,.atos,.refs{grid-template-columns:1fr}
+ .tks,.hooks,.two,.feature{grid-template-columns:1fr}
+ .feature{gap:32px}
+ .cal{grid-template-columns:1fr;gap:0}
+ .cal::before{top:0;bottom:0;left:13px;right:auto;width:2px;height:auto}
+ .step{padding:0 0 26px 50px}.step .dot{top:0}
+}
+@media (min-width:901px) and (max-width:1100px){.atos{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+
+<header class="hero">
+<div class="lights" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="wrap">
+<span class="tag">Guia pra parceiros · Natal 2026</span>
+<div class="logos"><img class="o" src="img/logo-olivers.svg" alt="Øliver's Pizza Artesanal"><span class="x">+</span><img class="c" src="img/logo-coca-cola.svg" alt="Coca-Cola"></div>
+<h1>Natal com presente<br><span class="g">dentro da caixa.</span></h1>
+<p>Tudo o que você precisa pra contar a campanha de Natal da Øliver's com a Coca-Cola: os combos, o Christmas Ticket, o enredo do conteúdo e os ganchos que funcionam.</p>
+<div class="pills"><a href="#datas">📅 Datas</a><a href="#combos">🍕 Combos</a><a href="#ticket">🎟️ Christmas Ticket</a><a href="#enredo">🎬 Enredo</a><a href="#ganchos">🪝 Ganchos</a><a href="#regras">✅ Pode e não pode</a></div>
+</div>
+</header>
+
+<section id="datas" class="alt"><div class="wrap">
+<div class="kicker">A campanha em 30 segundos</div>
+<h2>Duas fases, <em>um Natal inteiro</em></h2>
+<p class="lead">É uma campanha de <b>delivery</b>: vale nos pedidos pelo iFood, pelo 99Food e pelo site da Øliver's, em todas as lojas da rede.</p>
+<div class="cal">
+<div class="step hl"><div class="dot"></div><div class="d">Qui 10/12</div><h4>Combos de Natal no ar</h4><p>Três combos com Coca-Cola 2L, dois deles com a Pizza de Rabanada.</p></div>
+<div class="step"><div class="dot"></div><div class="d">Você recebe</div><h4>Seu combo chega</h4><p>Já com o Christmas Ticket na caixa. Grave tudo na hora que receber.</p></div>
+<div class="step hl"><div class="dot"></div><div class="d">Seg 14/12</div><h4>Entram os Christmas Tickets</h4><p>Os pedidos passam a levar o ticket preso na caixa, enquanto durarem.</p></div>
+<div class="step"><div class="dot"></div><div class="d">Até 25/12</div><h4>Últimos tickets</h4><p>A campanha vai até o Natal. Os prêmios podem ser usados até 15/01/2027.</p></div>
+</div>
+<div class="lojas"><span>Niterói</span><span>São Gonçalo</span><span>Alcântara</span><span>Maricá</span><span>Itaipuaçu</span><span>Araruama</span><span>Cabo Frio</span><span>Lapa</span><span>Copacabana</span></div>
+</div></section>
+
+<section id="combos"><div class="wrap">
+<div class="kicker">Combos de Natal</div>
+<h2>Sua mesa <em>completa</em></h2>
+<p class="lead">No cardápio, a categoria se chama <b>Especial de Natal Øliver's + Coca-Cola</b>. Todos vêm com Coca-Cola 2L, porque pizza de Natal é pedida em grupo.</p>
+<div class="combos">
+<article class="combo"><img src="img/combo-1.jpg" alt="Combo 1: pizza média e Coca-Cola 2L" loading="lazy"><div class="in"><div class="who">Combo 1</div><h4>Pizza média + Coca-Cola 2L</h4><ul><li>1 pizza média, sabor à escolha</li><li>1 Coca-Cola 2L</li><li>Dá pra incluir uma Pizza de Rabanada pequena por + R$ 39,90</li></ul><div class="price"><small>a partir de</small>R$ 69,90</div></div></article>
+<article class="combo"><img src="img/combo-2.jpg" alt="Combo 2: pizza grande de calabresa, rabanada e Coca-Cola 2L" loading="lazy"><div class="in"><div class="who">Combo 2</div><h4>Pizza grande + Rabanada + Coca-Cola 2L</h4><ul><li>1 pizza grande de Calabresa com Cebola Roxa</li><li>1 Pizza de Rabanada pequena</li><li>1 Coca-Cola 2L</li></ul><div class="price"><small>de <s>R$ 191,70</s> por</small>R$ 129,90</div></div></article>
+<article class="combo"><img src="img/combo-3.jpg" alt="Combo 3: pizza meio a meio, rabanada e Coca-Cola 2L" loading="lazy"><div class="in"><div class="who">Combo 3</div><h4>Meio a meio + Rabanada + Coca-Cola 2L</h4><ul><li>1 pizza grande meio a meio: Frango com Catupiry e Marie</li><li>1 Pizza de Rabanada pequena</li><li>1 Coca-Cola 2L</li></ul><div class="price"><small>de <s>R$ 236,70</s> por</small>R$ 159,90</div></div></article>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap feature">
+<div><img class="photo" src="img/pizza-rabanada.jpg" alt="Pizza de Rabanada da Øliver's" loading="lazy"></div>
+<div>
+<div class="kicker">A estrela da ceia</div>
+<h2>Pizza de <em>Rabanada</em></h2>
+<p class="lead">O doce mais pedido do Natal virou pizza. É o que mais chama atenção na câmera e o que mais gera comentário. Vale um close bem demorado.</p>
+<ul>
+<li><b>🍞</b><span><strong>O que mostrar:</strong> o corte da fatia, a calda escorrendo, o açúcar com canela brilhando.</span></li>
+<li><b>🥤</b><span><strong>A combinação:</strong> rabanada quentinha com Coca-Cola gelada. Mostre o gole logo depois da mordida.</span></li>
+<li><b>👵</b><span><strong>O gatilho:</strong> a memória da rabanada de Natal da família. Todo mundo tem uma.</span></li>
+</ul>
+</div>
+</div></section>
+
+<section id="ticket"><div class="wrap">
+<div class="kicker">A partir de 14/12</div>
+<h2>Christmas <em>Ticket</em></h2>
+<p class="lead">O Black Ticket virou assunto na Copa. No Natal, ele volta em edição especial com a Coca-Cola: quem pede o combo de Natal recebe o ticket junto com a pizza, preso na caixa.</p>
+<img class="ticketimg" src="img/christmas-ticket.jpg" alt="Christmas Ticket Øliver's + Coca-Cola" loading="lazy">
+<div class="flow"><span>🛵 Pedido de combo de Natal</span><em>+</em><span>🥤 Coca-Cola 2L</span><em>=</em><span>🎟️ Christmas Ticket</span></div>
+<div class="tks">
+<div class="tk"><span class="badge">Todo ticket</span><div class="big">R$ 50 no <i>próximo pedido</i></div>
+<ul><li><b>🎫</b>Cupom impresso no verso do ticket</li><li><b>🛒</b>Vale no site da Øliver's, em pedidos acima de R$ 180</li><li><b>🗓️</b>1 uso por CPF, até 15/01/2027</li></ul></div>
+<div class="tk mega"><span class="badge o">Só 5 por loja</span><div class="big">Mega <i>Premiado</i></div>
+<p style="color:#eadfcf">Entre os tickets, <b>cada loja tem só 5 Mega Premiados</b>. A frente é igual a todos os outros: a surpresa está no verso. Quem encontra leva:</p>
+<ul><li><b>🍕</b>Um pedido especial no delivery: pizza salgada grande, pizza doce média e Coca-Cola</li><li><b>🎄</b>Uma experiência no rodízio com acompanhante e 1 Coca-Cola por pessoa</li><li><b>🎫</b>O cupom de R$ 50 no próximo pedido</li></ul></div>
+</div>
+</div></section>
+
+<section id="enredo" class="alt"><div class="wrap">
+<div class="kicker">O enredo do conteúdo</div>
+<h2>Uma história em <em>quatro atos</em></h2>
+<p class="lead">Não é um anúncio de combo. É a história de um Natal que chegou pelo delivery e trouxe uma surpresa na caixa. Use os quatro atos no Reels ou divida em uma sequência de stories.</p>
+<div class="atos">
+<div class="ato"><div class="n">1</div><h3>A mesa vazia</h3><p>O problema real: Natal chegando, família reunida, ninguém quer passar a noite na cozinha.</p><div class="fala">"Esse ano a ceia vai ser diferente."</div></div>
+<div class="ato"><div class="n">2</div><h3>O pedido chega</h3><p>O motoboy, a caixa, a Coca gelada. Abre a pizza, mostra a meio a meio e a Pizza de Rabanada.</p><div class="fala">"Pizza de Rabanada. Sim, isso existe."</div></div>
+<div class="ato"><div class="n">3</div><h3>A surpresa</h3><p>Repara no ticket preso na caixa. Lê, vira devagar, mostra a reação. Esse é o pico do vídeo.</p><div class="fala">"Tem um ticket aqui. Será que é um dos 5 Mega?"</div></div>
+<div class="ato"><div class="n">4</div><h3>O convite</h3><p>Chama o seguidor pra viver a mesma surpresa: pedir o combo e procurar o próprio ticket.</p><div class="fala">"Só tem 5 Mega em cada loja. Vai lá caçar o seu."</div></div>
+</div>
+</div></section>
+
+<section id="ganchos"><div class="wrap">
+<div class="kicker">Ganchos pros 3 primeiros segundos</div>
+<h2>Escolha o seu <em>gancho</em></h2>
+<p class="lead">Cada gancho mostra o desejo que ele ativa, a intenção do vídeo e o potencial de alcance e de conversão. Adapte pro seu jeito de falar.</p>
+<div class="hooks">
+<div class="hook"><q>Eu achei um ticket dourado na caixa da pizza.</q><div class="meta"><span>Estima: sorte e conquista</span><span class="v">Viral: alto</span><span class="c">Conversão: alta</span></div><p>Intenção: curiosidade imediata. Abra já com o ticket na mão e só depois mostre a pizza.</p></div>
+<div class="hook"><q>Pizza de Rabanada no Natal: gênio ou crime?</q><div class="meta"><span>Social: debate</span><span class="v">Viral: alto</span><span class="c">Conversão: média</span></div><p>Intenção: comentário e compartilhamento. Prove na câmera e dê seu veredito no fim.</p></div>
+<div class="hook"><q>Minha avó vai me deserdar, mas essa rabanada é melhor.</q><div class="meta"><span>Pertencimento: família</span><span class="v">Viral: alto</span><span class="c">Conversão: média</span></div><p>Intenção: humor com memória afetiva. Funciona muito com a família reagindo.</p></div>
+<div class="hook"><q>Esse ano a ceia de Natal veio de moto.</q><div class="meta"><span>Fisiológico: praticidade</span><span class="v">Viral: médio</span><span class="c">Conversão: alta</span></div><p>Intenção: mostrar a solução. Corte da cozinha bagunçada pra caixa chegando.</p></div>
+<div class="hook"><q>Só existem 5 desses em cada loja da Øliver's.</q><div class="meta"><span>Estima: exclusividade</span><span class="v">Viral: médio</span><span class="c">Conversão: alta</span></div><p>Intenção: urgência e escassez. Ideal pro fim da campanha, perto do dia 25.</p></div>
+<div class="hook"><q>POV: você pediu pizza e ganhou um rodízio.</q><div class="meta"><span>Autorrealização: experiência</span><span class="v">Viral: alto</span><span class="c">Conversão: alta</span></div><p>Intenção: mostrar o maior prêmio do Mega. Use só como possibilidade: "e se o seu for Mega?"</p></div>
+<div class="hook"><q>Montei a ceia de Natal com R$ 159,90.</q><div class="meta"><span>Segurança: economia</span><span class="v">Viral: médio</span><span class="c">Conversão: alta</span></div><p>Intenção: valor percebido. Mostre tudo o que vem no combo 3, item por item.</p></div>
+<div class="hook"><q>O barulho mais natalino que existe.</q><div class="meta"><span>Fisiológico: prazer</span><span class="v">Viral: médio</span><span class="c">Conversão: média</span></div><p>Intenção: ASMR. Coca abrindo, gelo no copo, a primeira mordida da pizza.</p></div>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<div class="kicker">Referências de formato</div>
+<h2>O que já <em>funcionou</em></h2>
+<p class="lead">No Natal do ano passado, com a Coca-Cola, os vídeos que mais renderam foram simples e com reação real. Este ano o brinde é o Christmas Ticket, mas a vibe é a mesma.</p>
+<div class="refs">
+<div class="ref"><span class="y">Natal 2025</span><div class="e">🍕</div><h4>"A Pizza de Rabanada chegou"</h4><p>Unboxing da caixa abrindo devagar, close no recheio e a primeira fatia saindo.</p></div>
+<div class="ref"><span class="y">Natal 2025</span><div class="e">😋</div><h4>"Vou te convencer a comer Pizza de Rabanada"</h4><p>Quem nunca provou desconfia, prova na câmera e se rende. Reação verdadeira vende.</p></div>
+<div class="ref"><span class="y">Natal 2025</span><div class="e">👯</div><h4>Duas amigas dividindo a pizza</h4><p>Conversa leve em volta da mesa, com a Coca no meio. Parece cena de ceia, não de anúncio.</p></div>
+<div class="ref"><span class="y">Novo em 2026</span><div class="e">🎟️</div><h4>A revelação do ticket</h4><p>Câmera fixa no ticket, a mão vira devagar, corta pra reação. O suspense é o conteúdo.</p></div>
+<div class="ref"><span class="y">Novo em 2026</span><div class="e">👨‍👩‍👧</div><h4>A família reagindo</h4><p>Cada pessoa prova a rabanada e dá nota. O mais velho da mesa é sempre o melhor jurado.</p></div>
+<div class="ref"><span class="y">Novo em 2026</span><div class="e">🎄</div><h4>Ceia em 15 segundos</h4><p>Transições rápidas: mesa vazia, campainha, caixa, mesa posta. Fecha com o ticket na mão.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="kicker">Se o seu formato for stories</div>
+<h2>Sequência <em>sugerida</em></h2>
+<ol class="seq">
+<li><b>A chegada:</b> o pedido chegando, com a marca da Øliver's na caixa e a Coca-Cola 2L aparecendo.</li>
+<li><b>A abertura:</b> os combos na mesa. Mostre a Pizza de Rabanada de pertinho.</li>
+<li><b>A prova:</b> a primeira mordida e o gole de Coca gelada. Sua reação sincera.</li>
+<li><b>O ticket:</b> "olha o que veio na caixa". Explique que todo ticket dá R$ 50 no próximo pedido e que cada loja tem só 5 Mega Premiados.</li>
+<li><b>O convite:</b> link ou figurinha pro pedido, com "peça o seu combo de Natal e procure o seu ticket".</li>
+</ol>
+</div></section>
+
+<section id="regras" class="alt"><div class="wrap">
+<div class="kicker">Pra todo mundo falar a mesma coisa</div>
+<h2>Pode e <em>não pode</em></h2>
+<div class="two">
+<div class="box yes"><h3>Sempre fale</h3><ul>
+<li><i>✓</i>Øliver's + Coca-Cola, as duas marcas juntas</li>
+<li><i>✓</i>Que os combos estão no iFood, no 99Food e no site da Øliver's</li>
+<li><i>✓</i>Que os Christmas Tickets vão nos pedidos a partir de 14/12, enquanto durarem</li>
+<li><i>✓</i>Que todo ticket dá R$ 50 no próximo pedido e que cada loja tem só 5 Mega Premiados</li>
+<li><i>✓</i>Marque o perfil da Øliver's e use a collab quando for combinado</li>
+</ul></div>
+<div class="box no"><h3>Nunca faça</h3><ul>
+<li><i>✕</i>Mostrar o código do cupom ou o verso do ticket. O cupom é de quem recebe o ticket</li>
+<li><i>✕</i>Prometer que todo pedido ganha um Mega Premiado. São só 5 por loja</li>
+<li><i>✕</i>Dizer que o ticket vem em qualquer pedido. A prioridade é o combo de Natal com Coca-Cola</li>
+<li><i>✕</i>Mostrar bebidas de outras marcas na cena</li>
+<li><i>✕</i>Postar antes da data combinada com a gente</li>
+</ul></div>
+</div>
+<div class="legenda" id="leg">🎄 Esse ano a ceia veio pelo delivery da @oliverspizza, com Coca-Cola gelada e a Pizza de Rabanada que eu precisava provar.
+
+E tem mais: a partir de 14/12, os combos de Natal vêm com o Christmas Ticket. Todo ticket dá R$ 50 no próximo pedido, e cada loja tem só 5 Mega Premiados, com pedido especial e rodízio de presente.
+
+Peça o seu combo no iFood, no 99Food ou no site da Øliver's e boa sorte na caça ao seu ticket! 🎟️
+
+#publi</div>
+<button class="copy" type="button" onclick="navigator.clipboard.writeText(document.getElementById('leg').innerText).then(()=>{this.textContent='Legenda copiada ✓'})">Copiar legenda sugerida</button>
+<p class="lead" style="margin-top:14px;font-size:.92rem">A legenda é uma base: deixe com a sua voz.</p>
+</div></section>
+
+<section class="final"><div class="wrap">
+<div class="kicker">Combinados</div>
+<h2>Bora colocar esse <em>Natal</em> no ar</h2>
+<p class="lead">Recebeu o combo? Grave na hora, mande pra gente aprovar e poste na data combinada. Qualquer dúvida, fale com a Duda, do marketing da Øliver's.</p>
+<div class="sign">Com carinho, time Øliver's 🎄</div>
+</div></section>
+
+<footer>Øliver's Pizza + Coca-Cola · Natal 2026 · Delivery · Promoção sujeita à disponibilidade de tickets em cada loja.</footer>
+
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var s=document.querySelector('.snow');for(var i=0;i<38;i++){var e=document.createElement('i');var z=2+Math.random()*5;e.style.left=Math.random()*100+'vw';e.style.width=e.style.height=z+'px';e.style.opacity=.3+Math.random()*.6;e.style.animationDuration=8+Math.random()*12+'s';e.style.animationDelay=-Math.random()*20+'s';e.style.setProperty('--dx',(Math.random()*60-30)+'px');s.appendChild(e)}})();
+</script>
+</body>
+</html>
