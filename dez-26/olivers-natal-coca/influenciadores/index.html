@@ -128,6 +128,13 @@ footer{padding:36px 0 60px;text-align:center;color:#7d6a5b;font-size:.82rem}
  .step{padding:0 0 26px 50px}.step .dot{top:0}
 }
 @media (min-width:901px) and (max-width:1100px){.atos{grid-template-columns:1fr 1fr}}
+.fmts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.fmt{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.fmt.hl{border:2px solid var(--gold);background:linear-gradient(170deg,#2a0d0f,var(--card))}
+.fmt .e{font-size:2rem}.fmt h3{font-size:1.15rem;margin:12px 0 8px}.fmt p{color:var(--muted);font-size:.93rem}
+.fmt ul{list-style:none;display:grid;gap:8px;margin-top:12px;color:#eadfcf;font-size:.92rem}.fmt li::before{content:"✦ ";color:var(--gold)}
+.trend{margin-top:22px;background:rgba(26,92,63,.22);border:1px solid rgba(143,224,181,.35);border-radius:18px;padding:18px 22px;color:#dff5e8}
+@media (max-width:900px){.fmts{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -140,7 +147,7 @@ footer{padding:36px 0 60px;text-align:center;color:#7d6a5b;font-size:.82rem}
 <div class="logos"><img class="o" src="img/logo-olivers.svg" alt="Øliver's Pizza Artesanal"><span class="x">+</span><img class="c" src="img/logo-coca-cola.svg" alt="Coca-Cola"></div>
 <h1>Natal com presente<br><span class="g">dentro da caixa.</span></h1>
 <p>Tudo o que você precisa pra contar a campanha de Natal da Øliver's com a Coca-Cola: os combos, o Christmas Ticket, o enredo do conteúdo e os ganchos que funcionam.</p>
-<div class="pills"><a href="#datas">📅 Datas</a><a href="#combos">🍕 Combos</a><a href="#ticket">🎟️ Christmas Ticket</a><a href="#enredo">🎬 Enredo</a><a href="#ganchos">🪝 Ganchos</a><a href="#regras">✅ Pode e não pode</a></div>
+<div class="pills"><a href="#datas">📅 Datas</a><a href="#combos">🍕 Combos</a><a href="#ticket">🎟️ Christmas Ticket</a><a href="#enredo">🎬 Enredo</a><a href="#formatos">📲 Formatos</a><a href="#ganchos">🪝 Ganchos</a><a href="#regras">✅ Pode e não pode</a></div>
 </div>
 </header>
 
@@ -239,7 +246,19 @@ footer{padding:36px 0 60px;text-align:center;color:#7d6a5b;font-size:.82rem}
 </div>
 </div></section>
 
-<section><div class="wrap">
+<section id="formatos"><div class="wrap">
+<div class="kicker">Como a parceria acontece</div>
+<h2>Stories com o seu cupom, <em>feed em collab</em></h2>
+<p class="lead">O formato ideal tem duas partes: os stories, onde você apresenta o seu cupom exclusivo, e um conteúdo de feed em collab com a Øliver's, em Reels ou em carrossel interativo.</p>
+<div class="fmts">
+<div class="fmt hl"><div class="e">📲</div><h3>Stories com o seu cupom</h3><p>A gente cria um cupom só seu pra você oferecer pros seus seguidores. Nos stories, você conta a experiência e divulga o cupom.</p><ul><li>Mostre o pedido chegando e a sua reação</li><li>Apresente o seu cupom com figurinha de link</li><li>Feche com o Christmas Ticket: "e ainda vem um ticket na caixa"</li></ul></div>
+<div class="fmt"><div class="e">🎬</div><h3>Reels em collab</h3><p>O vídeo da experiência completa, seguindo o enredo em 4 atos: mesa vazia, pedido chegando, surpresa do ticket e convite.</p><ul><li>Gancho forte nos 3 primeiros segundos</li><li>Close na Pizza de Rabanada e na Coca gelada</li><li>Postado em collab com a Øliver's</li></ul></div>
+<div class="fmt"><div class="e">🃏</div><h3>Carrossel interativo em collab</h3><p>Um carrossel que faz o seguidor participar. Funciona muito bem pra explicar o ticket de um jeito leve.</p><ul><li>"Qual combo é a sua cara?" com uma tela por combo</li><li>"Arrasta pra ver se o meu ticket era Mega"</li><li>"Monte a sua ceia" terminando no combo 3</li></ul></div>
+</div>
+<div class="trend">✨ <b>Tem um formato em alta que combina com você?</b> Manda pra gente. A Duda pode compartilhar outras referências e conteúdos que estão bombando, e a gente adapta junto.</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
 <div class="kicker">Se o seu formato for stories</div>
 <h2>Sequência <em>sugerida</em></h2>
 <ol class="seq">
@@ -247,7 +266,7 @@ footer{padding:36px 0 60px;text-align:center;color:#7d6a5b;font-size:.82rem}
 <li><b>A abertura:</b> os combos na mesa. Mostre a Pizza de Rabanada de pertinho.</li>
 <li><b>A prova:</b> a primeira mordida e o gole de Coca gelada. Sua reação sincera.</li>
 <li><b>O ticket:</b> "olha o que veio na caixa". Explique que todo ticket dá R$ 50 no próximo pedido e que cada loja tem só 5 Mega Premiados.</li>
-<li><b>O convite:</b> link ou figurinha pro pedido, com "peça o seu combo de Natal e procure o seu ticket".</li>
+<li><b>O convite:</b> o seu cupom exclusivo com figurinha de link, e "peça o seu combo de Natal e procure o seu ticket".</li>
 </ol>
 </div></section>
 
@@ -263,7 +282,7 @@ footer{padding:36px 0 60px;text-align:center;color:#7d6a5b;font-size:.82rem}
 <li><i>✓</i>Marque o perfil da Øliver's e use a collab quando for combinado</li>
 </ul></div>
 <div class="box no"><h3>Nunca faça</h3><ul>
-<li><i>✕</i>Mostrar o código do cupom ou o verso do ticket. O cupom é de quem recebe o ticket</li>
+<li><i>✕</i>Mostrar o verso do ticket ou o cupom impresso nele. Esse cupom é só de quem recebe o ticket. O seu cupom exclusivo, esse sim, pode e deve aparecer</li>
 <li><i>✕</i>Prometer que todo pedido ganha um Mega Premiado. São só 5 por loja</li>
 <li><i>✕</i>Dizer que o ticket vem em qualquer pedido. A prioridade é o combo de Natal com Coca-Cola</li>
 <li><i>✕</i>Mostrar bebidas de outras marcas na cena</li>
