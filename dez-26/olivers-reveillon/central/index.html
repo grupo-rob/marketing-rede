@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Welcome 2027 by Øliver's · central</title><meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F3EF;--card:#FFFFFF;--card-2:#EEEAE3;--ink:#17140F;--ink-2:#4A443B;--ink-3:#857D71;--rule:#DDD7CD;
+  --olv:#C8372D;--tmk:#3346A8;--ogr:#D80A5F;--rob:#2B2622;--good:#1F7A4A;--good-bg:#1F7A4A16;--bad:#B4421F;--bad-bg:#B4421F14;--warn:#9A6A00;--warn-bg:#F0B35B26;--night:#16130F;
+  --display:'Bricolage Grotesque','Arial Narrow',system-ui,sans-serif;--body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --shadow:0 1px 0 #17140F0a,0 18px 40px -26px #17140F55;--maxw:1080px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#121010;--card:#1B1816;--card-2:#24201D;--ink:#F3EEE7;--ink-2:#CFC6BA;--ink-3:#958B7E;--rule:#332D28;
+  --olv:#E5584C;--tmk:#7F90F0;--ogr:#F2508E;--rob:#D9CFC2;--good:#6CC797;--good-bg:#6CC79720;--bad:#F08A63;--bad-bg:#F08A6322;--warn:#F0B35B;--warn-bg:#F0B35B22;--night:#0B0A09;--shadow:0 1px 0 #0000,0 18px 40px -24px #000c;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#121010;--card:#1B1816;--card-2:#24201D;--ink:#F3EEE7;--ink-2:#CFC6BA;--ink-3:#958B7E;--rule:#332D28;
+  --olv:#E5584C;--tmk:#7F90F0;--ogr:#F2508E;--rob:#D9CFC2;--good:#6CC797;--good-bg:#6CC79720;--bad:#F08A63;--bad-bg:#F08A6322;--warn:#F0B35B;--warn-bg:#F0B35B22;--night:#0B0A09;--shadow:0 1px 0 #0000,0 18px 40px -24px #000c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:16px}
+p{margin:0 0 12px} strong,b{font-weight:800}
+h1,h2,h3{text-wrap:balance}
+a{color:inherit}
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;height:56px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;font:700 13px var(--body);color:var(--ink-2);padding:7px 14px;border-radius:999px;border:1px solid var(--rule);display:inline-flex;align-items:center;gap:8px}
+.tabs a .d{width:8px;height:8px;border-radius:2px}
+.toggle{flex:none;border:1px solid var(--rule);background:transparent;color:var(--ink-2);font:700 12px var(--body);padding:7px 12px;border-radius:999px;cursor:pointer}
+.hero{background:var(--night);color:#F3EEE7;position:relative;overflow:hidden}
+.hero .wrap{padding-block:64px 48px;position:relative}
+.stripes{position:absolute;inset:0 0 auto auto;width:min(46%,420px);height:100%;display:grid;grid-template-columns:repeat(3,1fr)}
+.stripes i:nth-child(1){background:#C8372D}.stripes i:nth-child(2){background:#3346A8}.stripes i:nth-child(3){background:#D80A5F}
+.stripes::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#16130F 0%,#16130Fcc 30%,#16130F00 100%)}
+.eyebrow{font:800 12px var(--body);letter-spacing:.18em;text-transform:uppercase;color:#C9BFB2;position:relative}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(42px,8.5vw,92px);line-height:.92;letter-spacing:-.035em;margin:16px 0 20px;position:relative;max-width:13ch}
+.hero h1 em{font-style:normal;color:#F0B35B;display:block}
+.lede{font-size:clamp(16px,2vw,18px);color:#D8CFC3;max-width:56ch;margin:0;position:relative}
+.pend{position:relative;margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.pend div{background:#ffffff12;border:1px dashed #F0B35B;border-radius:14px;padding:14px 16px;font-size:14px;color:#E8DFD3}
+.pend b{color:#F0B35B;display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.brand{--c:var(--olv)}.brand.tmk{--c:var(--tmk)}.brand.ogr{--c:var(--ogr)}.brand.rob{--c:#2B2622}
+.chapter{margin-inline:calc(50% - 50vw);padding-inline:max(16px,calc(50vw - var(--maxw)/2 + 16px));padding-block:56px 44px;background:var(--c);color:#fff;position:relative;overflow:hidden}
+.chapter::after{content:attr(data-mark);position:absolute;right:max(10px,calc(50vw - var(--maxw)/2));bottom:-.18em;font-family:var(--display);font-weight:800;font-size:clamp(100px,20vw,230px);line-height:1;letter-spacing:-.05em;color:#ffffff1c;pointer-events:none}
+.chapter .tag{display:inline-block;font:800 12px var(--body);letter-spacing:.16em;text-transform:uppercase;background:#ffffff26;border:1px solid #ffffff4d;padding:6px 13px;border-radius:999px}
+.chapter h2{font-family:var(--display);font-weight:800;font-size:clamp(40px,7.5vw,80px);line-height:.92;letter-spacing:-.035em;margin:16px 0 14px;max-width:15ch;position:relative;z-index:1}
+.chapter .intro{font-size:clamp(15px,2vw,18px);max-width:58ch;opacity:.95;margin:0;position:relative;z-index:1}
+.block{padding-block:40px 4px}
+.bh{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.bh .n{font-family:var(--display);font-weight:800;font-size:14px;color:var(--c);border:2px solid var(--c);border-radius:8px;padding:0 7px;flex:none}
+.bh h3{font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,32px);line-height:1.05;letter-spacing:-.02em;margin:0}
+.sub{color:var(--ink-3);font-size:14px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.kpi{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.kpi .l{font:700 12px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.kpi .v{font-family:var(--display);font-weight:800;font-size:30px;line-height:1.1;letter-spacing:-.02em;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:13.5px;color:var(--ink-2)}
+.up{color:var(--good);font-weight:800}.dn{color:var(--bad);font-weight:800}
+.ph{background:var(--warn-bg);border:2px dashed var(--warn);border-radius:16px;padding:18px 20px;color:var(--ink)}
+.ph .l{font:800 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--warn)}
+.ph p{margin:6px 0 0;color:var(--ink-2);font-size:14.5px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}
+.card h4{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.01em;margin:0 0 6px;line-height:1.15}
+.card .when{font:800 12px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.card ul{margin:8px 0 0;padding-left:18px}.card li{margin:4px 0}
+.alert{border-left:4px solid var(--bad);background:var(--bad-bg)}
+.okc{border-left:4px solid var(--good);background:var(--good-bg)}
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden;font-size:14px;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{padding:10px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.tbl th{font:800 11.5px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);background:var(--card-2)}
+.tbl tr:last-child td{border-bottom:0}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;font:800 11px var(--body);letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--card-2);color:var(--ink-2);margin:0 4px 4px 0}
+.pill.o{background:#C8372D22;color:var(--olv)}.pill.t{background:#3346A822;color:var(--tmk)}.pill.g{background:#D80A5F22;color:var(--ogr)}.pill.r{background:var(--card-2);color:var(--ink)}
+.timeline{display:grid;gap:10px}
+.tl{display:grid;grid-template-columns:96px 1fr;gap:14px;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 16px}
+.tl .dt{font-family:var(--display);font-weight:800;font-size:20px;line-height:1.1}
+.tl .dt small{display:block;font:700 12px var(--body);color:var(--ink-3)}
+@media (max-width:520px){.tl{grid-template-columns:1fr;gap:4px}}
+.quote{font-family:var(--display);font-weight:700;font-size:clamp(20px,3vw,26px);line-height:1.2;letter-spacing:-.01em;border-left:4px solid var(--c);padding:4px 0 4px 16px;margin:8px 0 16px}
+.rows{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:baseline;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:11px 16px}
+.row .dt{font-family:var(--display);font-weight:800;font-size:17px;line-height:1.15}
+.row.hl{border:2px solid var(--ogr);background:color-mix(in srgb,var(--ogr) 8%,var(--card))}
+@media (max-width:520px){.row{grid-template-columns:1fr;gap:2px}}
+footer{border-top:1px solid var(--rule);margin-top:56px;padding-block:28px 48px;color:var(--ink-3);font-size:13px}
+footer a{color:var(--ink-2)}
+
+.hero .stripes{width:min(40%,360px)}.hero.one .stripes{grid-template-columns:1fr}.hero.one .stripes i{background:var(--hc)!important}
+.sec{padding-block:36px 0}.sec h2{font-family:var(--display);font-weight:800;font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;line-height:1.05;margin:0 0 6px}
+.kpi.big{border-top:4px solid var(--c)}
+.did{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.chan{display:inline-block;font:800 12px var(--body);letter-spacing:.14em;text-transform:uppercase;background:#ffffff1f;border:1px solid #ffffff40;color:#fff;padding:6px 12px;border-radius:999px;position:relative;margin-left:6px}
+
+:root{--olv:#8E1B2B}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--olv:#E5707E}}
+:root[data-theme="dark"]{--olv:#E5707E}
+.hero{background:#4A0C17}.hero .wrap{padding-block:44px 48px}
+.hero img{height:84px;width:auto;display:block;margin-bottom:26px}
+.hero h1{font-size:clamp(38px,7vw,76px);max-width:15ch}.hero h1 em{color:#F2CF7E}
+.eyebrow{color:#E9C9BF}.lede{color:#F3E3DC}
+main{--c:var(--olv)}
+.block{padding-block:48px 4px}.block h2{font-family:var(--display);font-weight:800;font-size:clamp(26px,4vw,36px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.card p:last-child{margin-bottom:0}.card .when{margin-bottom:8px}
+.photo{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:start}.photo img{width:120px;height:120px;object-fit:cover;border-radius:12px}
+.dots{display:flex;flex-wrap:wrap;gap:5px;margin:14px 0 10px}.dots i{width:24px;height:14px;border-radius:3px}
+.dots .m{background:#D9A531}.dots .c{background:var(--olv)}.dots .o{background:color-mix(in srgb,var(--olv) 32%,var(--card))}
+.big{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;letter-spacing:-.03em}
+.key{font-size:14px;color:var(--ink-2);display:flex;gap:8px;align-items:center;margin:4px 0}.key i{flex:none;width:18px;height:11px;border-radius:3px}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:10px}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 16px 14px 58px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--olv);color:var(--card);font:800 14px/28px var(--body);text-align:center}
+.yes{color:var(--good);font-weight:800}.nw{white-space:nowrap}
+.fine{font-size:14px;color:var(--ink-2)}
+@media (max-width:520px){.tbl th,.tbl td{padding:9px 8px;font-size:13px}.photo{grid-template-columns:84px 1fr}.photo img{width:84px;height:84px}}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px;align-items:start}
+.pr{font-family:var(--display);font-weight:800;font-size:30px;line-height:1.1;letter-spacing:-.02em;color:var(--olv);margin:4px 0 12px}.pr small{display:block;font:600 13px var(--body);letter-spacing:0;color:var(--ink-3)}
+ul.pl{list-style:none;padding:0}.pl li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--rule);padding:4px 0;margin:0;font-size:14px}.pl b{white-space:nowrap}
+.tl{grid-template-columns:120px 1fr}.tl.on{border:2px solid var(--olv)}.tl.on .dt{color:var(--olv)}
+@media (max-width:520px){.tl{grid-template-columns:1fr}}
+.ph{width:100%;border-radius:10px;display:block;margin:0 0 10px;aspect-ratio:4/3;object-fit:cover}.desc{background:var(--card-2);border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0 0}.jump{display:inline-block;margin-top:16px;background:#fff;color:#C8372D;font-weight:800;border-radius:999px;padding:8px 16px;text-decoration:none;position:relative}.alert{background:var(--warn-bg);border-left:4px solid var(--warn);border-radius:10px;padding:12px 14px;margin:0 0 14px}
+:root{--olv:#9A7425}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--olv:#E2BE6A}}
+:root[data-theme="dark"]{--olv:#E2BE6A}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#2a2210 0%,#0E0C09 55%)}
+.hero h1 em{color:#E2BE6A}.eyebrow{color:#CDBB93}.lede{color:#E6DDCC}
+.hero .facts{position:relative;display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.hero .facts span{border:1px solid #E2BE6A66;color:#F1E6CC;border-radius:999px;padding:6px 14px;font:700 13px var(--body)}
+.say{background:var(--card-2);border-left:4px solid var(--olv);border-radius:10px;padding:12px 14px;margin:10px 0 0;font-size:14.5px}
+.say b.who{display:block;font:800 11px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--olv);margin-bottom:4px}
+.no li::marker{color:var(--bad)}
+.ok li::marker{color:var(--good)}
+.alert{background:var(--warn-bg);border-left:4px solid var(--warn);border-radius:10px;padding:12px 14px;margin:0 0 14px}
+.red{border-left:4px solid var(--bad);background:var(--bad-bg)}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<img src="../img/logo-olivers.svg" alt="Øliver's Pizza Artesanal">
+<div class="eyebrow">Réveillon Øliver's · central · a partir de 10/12</div>
+<h1>Welcome 2027 by Øliver's: <em>como a central vende a virada.</em></h1>
+<p class="lede">Como vai ser a festa, como funciona a pré-reserva e a fila de espera, e o que falar pro cliente em cada momento, do primeiro contato até o pagamento.</p>
+<div class="facts"><span>31/12 · 21h às 2h</span><span>Øliver's Araruama</span><span>127 lugares</span><span>Reserva paga antes</span></div>
+</div></header>
+<main class="wrap">
+
+<section class="block"><h2>A dinâmica</h2><p class="sub">A festa vende por reserva antecipada. Hoje ainda não tem link de pagamento: a central monta a fila.</p>
+<div class="timeline">
+<div class="tl on"><div class="dt">10/12<small>quinta</small></div><div><b>Anúncio: reservas abrem em até 5 dias</b><br>A partir de hoje, quem chamar já pode fazer a <b>pré-reserva</b> com a central e entrar na <b>fila de espera</b>. Ainda não tem pagamento.</div></div>
+<div class="tl on"><div class="dt">até 15/12<small>abertura</small></div><div><b>Reservas abertas na TagMe</b><br>A central chama a fila <b>na ordem de entrada</b> e manda o link de pagamento. O lugar só fica garantido depois de pago.</div></div>
+<div class="tl"><div class="dt">até 30/12<small>ou até esgotar</small></div><div><b>Vendas seguem</b><br>Esgotou: quem chamar entra na lista de desistência.</div></div>
+<div class="tl on"><div class="dt">31/12<small>quinta</small></div><div><b>A festa, das 21h às 2h</b><br>A Øliver's Araruama abre só pra quem reservou. Não tem delivery nem atendimento normal na loja nesse dia.</div></div>
+</div></section>
+
+<section class="block"><h2>Venda o sonho, não a lista de itens</h2><p class="sub">O cliente não está comprando pizza: está escolhendo onde vai virar o ano. Comece pela experiência, depois os detalhes.</p>
+<p class="quote">Uma noite completa, com mesa garantida, a família toda junta, pizza a noite inteira, o lançamento de um japonês novo e os fogos na praia a poucos passos.</p>
+<div class="two">
+<div class="card"><h4>Os 4 pontos que vendem</h4><ul>
+<li><b>Mesa garantida a noite toda:</b> chega, senta e aproveita. Sem fila, sem correria pra achar lugar na virada.</li>
+<li><b>Comida liberada:</b> rodadas da seleção das pizzas mais queridas da casa + degustação de japonês.</li>
+<li><b>Lançamento:</b> o japonês da noite é a estreia de uma nova marca do Grupo. Quem estiver lá prova primeiro.</li>
+<li><b>Os fogos na praia:</b> com a pulseira dourada, sai pra ver os fogos e volta pra mesa.</li>
+</ul></div>
+<div class="card"><h4>Clima da noite</h4><ul>
+<li>DJ e música a noite inteira</li>
+<li>Contagem e brinde à meia-noite, todo mundo junto</li>
+<li>Lugares limitados: são 127 pessoas no total</li>
+<li>Bom pra família e pra grupo de amigos</li>
+</ul></div>
+</div></section>
+
+<section class="block"><h2>O que está na reserva</h2>
+<div class="two">
+<div class="card okc"><h4>Está incluso</h4><ul class="ok">
+<li>Mesa reservada das 21h às 2h</li>
+<li>Pizza liberada: seleção dos sabores mais queridos da casa</li>
+<li>Degustação de japonês, lançamento da nova marca do Grupo</li>
+<li>DJ e música a noite toda</li>
+<li>Pulseira dourada pra ir à praia ver os fogos e voltar</li>
+</ul></div>
+<div class="card red"><h4>Não está incluso</h4><ul class="no">
+<li><b>Todas as bebidas são vendidas à parte</b>, alcoólicas e não alcoólicas (água, refri e suco também). Tem cardápio de bebidas na noite.</li>
+<li>Não é open bar. Nunca fale "open bar" nem "tudo incluído".</li>
+</ul></div>
+</div></section>
+
+<section class="block"><h2>Categorias e valores</h2><p class="sub">Valor por pessoa, pago antes pela TagMe.</p>
+<div class="three">
+<div class="card"><div class="when">92 lugares</div><h4>Varanda</h4><div class="pr">R$ 299<small>por pessoa</small></div><p class="fine">Mesas perto da varanda, com vista privilegiada. É a mais desejada: ofereça primeiro.</p></div>
+<div class="card"><div class="when">35 lugares</div><h4>Salão</h4><div class="pr">R$ 279<small>por pessoa</small></div><p class="fine">A mesma noite completa, nas mesas do salão.</p></div>
+<div class="card"><div class="when">Criança</div><h4>Até 10 anos</h4><div class="pr">R$ 149<small>por criança</small></div><p class="fine">Não tem faixa grátis. Acima de 10 anos paga como adulto.</p></div>
+</div></section>
+
+<section class="block"><h2>Pré-reserva: o que anotar</h2><p class="sub">Toda pré-reserva entra na lista da central, na ordem em que chegou. É essa ordem que vale quando as reservas abrirem.</p>
+<ol class="steps">
+<li><b>Nome completo e WhatsApp</b> de quem está reservando.</li>
+<li><b>Quantas pessoas:</b> adultos e crianças até 10 anos, separados.</li>
+<li><b>Categoria que prefere:</b> Varanda ou Salão. Se aceitar a outra caso a preferida esgote, anote também.</li>
+<li><b>Data e hora do contato</b> (é o que define a posição na fila).</li>
+<li><b>Como chegou:</b> Instagram, comentário no post, já é cliente da loja, indicação.</li>
+<li><b>Avise sempre:</b> "a pré-reserva guarda sua vez na fila, o lugar fica garantido no pagamento". Nunca confirme lugar antes disso.</li>
+</ol>
+<div class="card alert" style="margin-top:14px"><b>Quem já está na fila sem ter falado com a central:</b> as pessoas que comentaram no post do Instagram e deixaram nome e WhatsApp. O marketing passa essa lista pra central. Elas recebem contato ativo (mensagem 2, abaixo).</div>
+</section>
+
+<section class="block"><h2>Abordagem: o que falar em cada momento</h2><p class="sub">Textos base pra WhatsApp. Pode adaptar ao jeito da conversa, mantendo as informações.</p>
+
+<div class="card" style="margin-bottom:12px"><div class="when">1 · Cliente chamou perguntando (antes de abrir)</div>
+<div class="say"><b class="who">Central</b>Oi, [nome]! Que bom que você quer virar o ano com a gente 🥂 O Welcome 2027 by Øliver's vai ser no dia 31/12, das 21h às 2h, na Øliver's Araruama: mesa garantida a noite toda, pizza liberada com os sabores mais queridos da casa, degustação de japonês (o lançamento de uma marca nova do nosso Grupo), DJ e pulseira pra ver os fogos na praia e voltar pra mesa.<br><br>Varanda R$ 299 · Salão R$ 279 · Criança até 10 anos R$ 149 (por pessoa). As bebidas são vendidas à parte.<br><br>As reservas abrem nos próximos dias e os lugares são limitados. Quer que eu já coloque seu nome na fila? Me diz quantas pessoas e se prefere Varanda ou Salão.</div></div>
+
+<div class="card" style="margin-bottom:12px"><div class="when">2 · Contato ativo com quem comentou no Instagram</div>
+<div class="say"><b class="who">Central</b>Oi, [nome]! Aqui é da Central da Øliver's. Você pediu pra ser avisado(a) do nosso Réveillon em Araruama, então você vem antes de todo mundo 😉 Vai ser no dia 31/12, das 21h às 2h: mesa garantida, pizza liberada, degustação de japonês com lançamento de marca nova, DJ e pulseira pra ver os fogos na praia.<br><br>Varanda R$ 299 · Salão R$ 279 · Criança até 10 anos R$ 149. Bebidas à parte.<br><br>Quer garantir sua vez na fila? Me conta quantas pessoas e qual categoria você prefere.</div></div>
+
+<div class="card" style="margin-bottom:12px"><div class="when">3 · Reservas abertas: chamar a fila, na ordem</div>
+<div class="say"><b class="who">Central</b>[nome], chegou a sua vez! 🎆 As reservas do Welcome 2027 by Øliver's abriram e seu lugar na fila está garantido até [dia e hora]. É só fazer o pagamento por aqui: [link TagMe]. Você tinha falado em [X adultos e Y crianças], na [Varanda/Salão]. Qualquer dúvida, estou aqui.</div>
+<p class="fine" style="margin-top:10px">Sugestão de regra: o cliente tem <b>24 horas</b> pra pagar. Passou disso, a vez vai pro próximo da fila (avise antes, com a mensagem 4).</p></div>
+
+<div class="card" style="margin-bottom:12px"><div class="when">4 · Lembrete pra quem ainda não pagou</div>
+<div class="say"><b class="who">Central</b>Oi, [nome]! Passando pra lembrar que sua vez no Réveillon fica guardada até [hora de hoje]. Depois disso, a gente precisa chamar a próxima pessoa da fila. Link pra garantir: [link TagMe] 🥂</div></div>
+
+<div class="card" style="margin-bottom:12px"><div class="when">5 · Pagou: confirmação</div>
+<div class="say"><b class="who">Central</b>Tudo certo, [nome]! Sua reserva no Welcome 2027 by Øliver's está confirmada 🎉 Dia 31/12, a partir das 21h, na Øliver's Araruama (Rod. Amaral Peixoto, 86204, Centro). Lembrando que as bebidas são vendidas à parte. Até a virada!</div></div>
+
+<div class="card"><div class="when">6 · Esgotou</div>
+<div class="say"><b class="who">Central</b>[nome], os lugares do Réveillon esgotaram 😕 Posso colocar seu nome na lista de desistência? Se abrir uma vaga, você é chamado(a) na ordem.</div></div>
+</section>
+
+<section class="block"><h2>Dúvidas que vão aparecer</h2>
+<div class="scroll"><table class="tbl"><thead><tr><th>Pergunta</th><th>Resposta</th></tr></thead><tbody>
+<tr><td><b>É open bar?</b></td><td>Não. A comida está na reserva; as bebidas, alcoólicas e não alcoólicas, são vendidas à parte, com cardápio na noite.</td></tr>
+<tr><td><b>Água e refri estão incluídos?</b></td><td>Não. Todas as bebidas são à parte.</td></tr>
+<tr><td><b>Que horas começa e termina?</b></td><td>Das 21h às 2h.</td></tr>
+<tr><td><b>Dá pra ir sem reserva?</b></td><td>Não. No dia 31 a loja abre só pra quem reservou.</td></tr>
+<tr><td><b>Como pago?</b></td><td>Antecipado, por pessoa, pelo link da TagMe que a central envia.</td></tr>
+<tr><td><b>A pré-reserva garante lugar?</b></td><td>Não. Ela guarda a vez na fila. O lugar fica garantido com o pagamento.</td></tr>
+<tr><td><b>Criança paga?</b></td><td>Sim. Até 10 anos, R$ 149. Acima de 10, valor de adulto.</td></tr>
+<tr><td><b>Posso ver os fogos na praia?</b></td><td>Pode. Sai com a pulseira dourada e volta pra mesa.</td></tr>
+<tr><td><b>Que japonês é esse?</b></td><td>É o lançamento de uma marca nova do Grupo, com degustação na noite. Quem estiver lá prova primeiro.</td></tr>
+<tr><td><b>Tem delivery no dia 31 em Araruama?</b></td><td>Não. A loja fica fechada pro público e abre só pra festa.</td></tr>
+<tr><td><b>Posso cancelar ou transferir?</b></td><td><span class="pill">Em confirmação</span> Não prometa nada: anote e diga que vai retornar.</td></tr>
+<tr><td><b>Tem estacionamento?</b></td><td><span class="pill">Em confirmação</span> Não prometa nada: anote e diga que vai retornar.</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="block"><h2>Regras da central</h2>
+<div class="two">
+<div class="card okc"><h4>Sempre</h4><ul class="ok">
+<li>Respeite a ordem da fila. Ninguém fura.</li>
+<li>Fale das bebidas à parte antes do pagamento, nunca depois.</li>
+<li>Ofereça a Varanda primeiro.</li>
+<li>Anote tudo na lista no mesmo momento da conversa.</li>
+</ul></div>
+<div class="card red"><h4>Nunca</h4><ul class="no">
+<li>Falar "open bar" ou "tudo incluído".</li>
+<li>Confirmar lugar sem pagamento.</li>
+<li>Dar desconto, cortesia ou meia-entrada fora da tabela.</li>
+<li>Prometer cancelamento, troca ou estacionamento antes da confirmação.</li>
+</ul></div>
+</div>
+<p class="fine" style="margin-top:14px">A lista da fila tem nome e telefone de clientes. Não compartilhe nem tire print: ela fica só com a central.</p>
+<p class="fine">Página da festa pro cliente: <a href="https://oliverspizza.com.br/reveillon">oliverspizza.com.br/reveillon</a> · WhatsApp da central: (21) 99899-5452</p>
+</section>
+</main>
+<footer><div class="wrap">Marketing · Grupo ROB Food · Réveillon 2026/27</div></footer>
+</body></html>
