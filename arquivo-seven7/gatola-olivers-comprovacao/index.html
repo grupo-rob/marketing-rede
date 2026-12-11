@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gatola × Øliver's · Comprovação</title>
+<meta name="description" content="Comprovação da campanha O Gatola da Cartola × Øliver's Pizza: lojas, canais digitais, LED e influenciadores.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0b0b; --ink:#f5f3ef; --muted:#a8a49c; --line:#262626; --card:#141414;
+  --teal:#1fa3b5; --red:#d7262e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* topo */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,var(--teal) 0 34px,#fff 34px 68px);opacity:.08}
+.hero .wrap{position:relative;padding:56px 20px 48px}
+.brand{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:36px}
+.brand img{height:64px;width:auto}
+.brand .x{font:400 28px Baskervville,serif;color:var(--muted)}
+.brand .gat{font:700 15px Inter;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--ink);padding:8px 14px;border-radius:999px}
+.kicker{font:600 12px Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+h1{font:400 clamp(38px,7vw,72px)/1.02 Baskervville,serif;letter-spacing:-.01em;max-width:13ch}
+h1 em{color:var(--red);font-style:italic}
+.lead{margin-top:20px;max-width:58ch;color:var(--muted);font-size:17px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:36px}
+.facts div{background:var(--bg);padding:18px}
+.facts b{display:block;font:400 30px/1.1 Baskervville,serif}
+.facts span{font-size:13px;color:var(--muted)}
+
+/* índice */
+nav{position:sticky;top:0;z-index:5;background:rgba(11,11,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:12px 20px;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:7px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+nav a:hover{color:var(--ink);border-color:var(--ink)}
+
+/* seções */
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.num{font:400 15px Baskervville,serif;color:var(--teal)}
+h2{font:400 clamp(28px,4.5vw,42px)/1.1 Baskervville,serif}
+.sub{color:var(--muted);max-width:62ch;margin-bottom:28px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+figure{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+figure img,figure video{width:100%;height:auto}
+.tall img{aspect-ratio:3/4;object-fit:cover}
+figcaption{padding:14px 16px;font-size:14px;color:var(--muted)}
+figcaption b{color:var(--ink);font-weight:600}
+ul.checks{list-style:none;display:grid;gap:8px;margin-top:20px}
+ul.checks li{padding-left:28px;position:relative;font-size:15px}
+ul.checks li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--teal);color:#fff;font-size:12px;display:grid;place-items:center;font-weight:700}
+
+/* influs */
+.influ{display:flex;flex-direction:column;text-decoration:none;transition:transform .2s}
+.influ:hover{transform:translateY(-3px)}
+.influ .cover{position:relative}
+.influ .cover img{aspect-ratio:9/16;object-fit:cover;width:100%}
+.influ .tag{position:absolute;top:10px;left:10px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,0,0,.7);padding:5px 9px;border-radius:999px}
+.influ figcaption{flex:1;display:flex;flex-direction:column;gap:6px}
+.influ .handle{color:var(--ink);font-weight:600}
+.influ .q{font-family:Baskervville,serif;font-style:italic;font-size:16px;color:var(--ink);line-height:1.35}
+.influ .go{margin-top:auto;font-size:13px;font-weight:600;color:var(--teal)}
+
+/* drive */
+.drive{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:15px;background:var(--ink);color:var(--bg);padding:13px 22px;border-radius:999px}
+footer{padding:36px 0 56px;color:var(--muted);font-size:13px}
+@media (max-width:600px){
+  section{padding:48px 0}
+  .hero .wrap{padding:40px 16px 36px}
+  .wrap{padding:0 16px}
+  .brand img{height:48px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <img src="img/logo-olivers-full-white.svg" alt="Øliver's Pizza">
+      <span class="x">×</span>
+      <span class="gat">O Gatola da Cartola</span>
+    </div>
+    <p class="kicker">Comprovação de campanha · novembro e dezembro de 2026</p>
+    <h1>O segredo saiu da cartola. <em>Em forma de pizza.</em></h1>
+    <p class="lead">Registro das entregas da parceria entre a Øliver's Pizza e o filme O Gatola da Cartola: combos especiais com caixa interativa pra colorir, displays e flyers nas lojas, banners nos canais digitais, painel de LED e conteúdo de influenciadores.</p>
+    <div class="facts">
+      <div><b>3</b><span>combos especiais de pizza gigante</span></div>
+      <div><b>17/11 a 05/12</b><span>período da campanha</span></div>
+      <div><b>3</b><span>canais de pedido (iFood, 99Food e site próprio)</span></div>
+      <div><b>4</b><span>influenciadores com conteúdo publicado</span></div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Seções">
+  <div class="wrap">
+    <a href="#lojas">Nas lojas</a>
+    <a href="#digital">Canais digitais</a>
+    <a href="#led">Painel de LED</a>
+    <a href="#influs">Influenciadores</a>
+    <a href="#arquivos">Arquivos</a>
+  </div>
+</nav>
+
+<main>
+<section id="lojas">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">01</span><h2>Nas lojas</h2></div>
+    <p class="sub">Caixa interativa pra colorir nos combos do Gatola, displays de mesa e flyers distribuídos nas unidades da Øliver's.</p>
+    <div class="grid g2">
+      <figure class="tall"><img src="img/loja-caixa-display-2.jpg" alt="Caixa interativa do Gatola com displays de mesa e flyers no balcão da loja" loading="lazy"><figcaption><b>Balcão</b> · caixa interativa, os dois modelos de display de mesa e os flyers da campanha</figcaption></figure>
+      <figure class="tall"><img src="img/loja-caixa-display-1.jpg" alt="Caixa interativa do Gatola sobre a mesa com display e flyer com QR code" loading="lazy"><figcaption><b>Salão</b> · caixa interativa na mesa, display "O segredo saiu da cartola" e flyer com QR code pro pedido</figcaption></figure>
+    </div>
+    <ul class="checks">
+      <li>Caixa interativa pra colorir em todos os combos especiais</li>
+      <li>Display de mesa frente e verso (15 × 21 cm)</li>
+      <li>Flyers pro salão e pro delivery, com QR code pro pedido</li>
+    </ul>
+  </div>
+</section>
+
+<section id="digital">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">02</span><h2>Canais digitais</h2></div>
+    <p class="sub">Seção especial "Gatola na Cartola + Oliver's" com os 3 combos e as fotos criadas pra campanha, e banner no topo do site de pedidos da Øliver's.</p>
+    <div class="grid g2">
+      <figure><img src="img/print-ifood.jpg" alt="Seção Gatola na Cartola + Oliver's no iFood com os três combos" loading="lazy"><figcaption><b>iFood</b> · seção "Gatola na Cartola + Oliver's" com os 3 combos gigantes</figcaption></figure>
+      <figure><img src="img/print-site-pedidos.jpg" alt="Banner do Gatola no topo do site de pedidos da Øliver's" loading="lazy"><figcaption><b>Site de pedidos Øliver's</b> · banner da campanha no topo e no carrossel de destaques de cada loja</figcaption></figure>
+    </div>
+    <ul class="checks">
+      <li>Combo 1 · Gigante ½ Calabresa com Cebola Roxa + ½ Frango com Requeijão</li>
+      <li>Combo 2 · Gigante ½ Marie + ½ 4 Queijos</li>
+      <li>Combo 3 · Gigante ½ Pepperoni + ½ Calabresa com Cebola Roxa, com 1 pizza pequena de Banana na Neve de brinde</li>
+      <li>Banners nos formatos de iFood, 99Food e site próprio</li>
+      <li>Instagram oficial @oliverspizza1: carrossel no feed e stories diários da campanha</li>
+    </ul>
+  </div>
+</section>
+
+<section id="led">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">03</span><h2>Painel de LED</h2></div>
+    <p class="sub">Motion da campanha rodando no painel de LED da Øliver's Cabo Frio.</p>
+    <figure style="max-width:720px">
+      <video src="img/led-cabo-frio.mp4" poster="img/led-poster.jpg" controls muted playsinline preload="metadata"></video>
+      <figcaption><b>Øliver's Cabo Frio</b> · motion "O Gatola da Cartola" no painel de LED</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="influs">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">04</span><h2>Influenciadores</h2></div>
+    <p class="sub">Conteúdos publicados no Instagram marcando a @oliverspizza1. Clique pra abrir cada post.</p>
+    <div class="grid g4">
+      <a class="influ" href="https://www.instagram.com/p/DgIXzGegyYi/" target="_blank" rel="noopener">
+        <figure>
+          <div class="cover"><img src="img/ig-DgIXzGegyYi.jpg" alt="Reels de Iago Carvalho colorindo a caixa do Gatola" loading="lazy"><span class="tag">Reels</span></div>
+          <figcaption><span class="handle">@iagocarvalhooficial</span><span class="q">"O segredo saiu da cartola. E, dessa vez, em forma de pizza."</span><span class="go">Ver no Instagram →</span></figcaption>
+        </figure>
+      </a>
+      <a class="influ" href="https://www.instagram.com/p/DgJEZGHt_j1/" target="_blank" rel="noopener">
+        <figure>
+          <div class="cover"><img src="img/ig-DgJEZGHt_j1.jpg" alt="Reels Cinema + Pizza da Prizinha Maricá com a caixa do Gatola" loading="lazy"><span class="tag">Reels</span></div>
+          <figcaption><span class="handle">@prizinha_marica</span><span class="q">"Cinema combina com pipoca, mas também combina com pizza!"</span><span class="go">Ver no Instagram →</span></figcaption>
+        </figure>
+      </a>
+      <a class="influ" href="https://www.instagram.com/p/DgGnmdVBY4X/" target="_blank" rel="noopener">
+        <figure>
+          <div class="cover"><img src="img/ig-DgGnmdVBY4X.jpg" alt="Reels da Ingryd com a filha colorindo a caixa do Gatola" loading="lazy"><span class="tag">Reels</span></div>
+          <figcaption><span class="handle">@eu.ingrydr</span><span class="q">"As caixas são interativas e podem ser coloridas pela criançada!"</span><span class="go">Ver no Instagram →</span></figcaption>
+        </figure>
+      </a>
+      <a class="influ" href="https://www.instagram.com/p/DgVKpn_oBKm/" target="_blank" rel="noopener">
+        <figure>
+          <div class="cover"><img src="img/ig-DgVKpn_oBKm.jpg" alt="Carrossel da Duda Bezerra com a caixa do Gatola colorida" loading="lazy"><span class="tag">Carrossel</span></div>
+          <figcaption><span class="handle">@duda.bezerra</span><span class="q">"Valores promocionais, pizza doce de brinde, caixa interativa."</span><span class="go">Ver no Instagram →</span></figcaption>
+        </figure>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="arquivos" style="border-bottom:0">
+  <div class="wrap">
+    <div class="drive">
+      <div>
+        <div class="sec-head" style="margin-bottom:6px"><span class="num">05</span><h2>Arquivos em alta</h2></div>
+        <p class="sub" style="margin:0">Fotos das lojas, prints dos canais e vídeo do LED em resolução original.</p>
+      </div>
+      <a class="btn" href="https://drive.google.com/drive/folders/1Ggdag-BApgUK-DV8MSPpASHQ5xBMCxH3" target="_blank" rel="noopener">Abrir no Drive</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Øliver's Pizza · Grupo ROB · campanha O Gatola da Cartola · TM &amp; © 2026 Dr. Seuss Enterprises, L.P.</div>
+</footer>
+
+</body>
+</html>

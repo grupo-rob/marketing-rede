@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grupo ROB · Demandas de Design</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#16181d;--mute:#5d6470;--line:#e3e6ee;--blue:#1d4ed8;--red:#d62828;--soft:#eef3ff;--warn:#fff6e0;--warnline:#f0c46b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1115;--card:#181b22;--ink:#eceef3;--mute:#a1a8b5;--line:#2a2f3a;--blue:#7aa2ff;--red:#ff6b6b;--soft:#1b2335;--warn:#2a2416;--warnline:#7a6330}}
+:root[data-theme="dark"]{--bg:#0f1115;--card:#181b22;--ink:#eceef3;--mute:#a1a8b5;--line:#2a2f3a;--blue:#7aa2ff;--red:#ff6b6b;--soft:#1b2335;--warn:#2a2416;--warnline:#7a6330}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+.page{max-width:860px;margin:0 auto;padding:32px 16px 64px}
+header{border-bottom:3px solid var(--red);padding-bottom:18px;margin-bottom:24px}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)}
+h1{font-size:30px;font-weight:800;margin:6px 0 8px;line-height:1.2}
+h2{font-size:21px;margin:0 0 12px}
+h3{font-size:15px;margin:18px 0 6px;color:var(--blue);text-transform:uppercase;letter-spacing:.04em}
+p{margin:6px 0}
+.lead{color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}
+.copy{background:var(--soft);border-left:4px solid var(--blue);border-radius:8px;padding:10px 14px;margin:8px 0;font-weight:600}
+.note{background:var(--warn);border:1px solid var(--warnline);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:14px}
+ul{padding-left:20px;margin:6px 0}
+li{margin:3px 0}
+a{color:var(--blue);word-break:break-word}
+.k{color:var(--mute);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.sizes{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.size{border:2px solid var(--red);border-radius:12px;padding:12px 14px;background:var(--soft)}
+.size .k{display:block}
+.size b{display:block;font-size:24px;font-weight:800;color:var(--red);margin:2px 0}
+.size small{color:var(--mute)}
+.fig{margin:14px 0 6px}.fig img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}.fig figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.st{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--soft);color:var(--blue);margin:0 6px 6px 0}.st.done{background:#2f7a4520;color:#2f7a45}
+.st.r{background:var(--warn);color:var(--ink)}
+.sub{border-top:1px dashed var(--line);margin-top:18px;padding-top:6px}
+h4{font-size:14px;margin:14px 0 4px;color:var(--ink)}
+nav a{display:inline-block;margin:4px 8px 4px 0;font-size:14px}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<span class="tag">Grupo ROB · Øliver's Pizza + Ogro Steaks</span>
+<h1>Demandas de design · Julia</h1>
+<p class="lead">As demandas em que precisamos do seu suporte, em ordem de prioridade. Cada bloco tem o contexto, o que entregar, as medidas e o prazo.</p>
+<nav><a href="#assets">Assets</a><a href="#adesivos">1. Cartelas de adesivos ✅</a><a href="#vinhos">2. Cardápio de vinhos ✅</a><a href="#gatola">3. Campanha Gatola · 10/11</a><a href="#ogro-sg">4. Ogro São Gonçalo</a></nav>
+</header>
+
+<section class="card" id="assets">
+<span class="st">Antes de começar</span>
+<h2>📁 Assets das marcas · confira se você tem tudo</h2>
+<p>Antes de começar as peças, confira se você tem acesso a tudo que precisa. Se faltar algo, avisa a gente que mandamos.</p>
+<ul>
+<li>☐ <b>Logos e identidade de cada marca:</b> nos brand books · Øliver's: <a href="https://brand.oliverspizza.com.br" target="_blank">brand.oliverspizza.com.br</a> · Ogro: <a href="https://brand.ogrosteaks.com.br" target="_blank">brand.ogrosteaks.com.br</a></li>
+<li>☐ <b>Fotos de produtos</b> pra usar em banners e criativos (pizzas da Øliver's: <a href="https://drive.google.com/drive/folders/1tv8kgeML7AgbvGDUAB1Xi5B4cdtWxF5C?usp=drive_link" target="_blank">pasta 1</a> · <a href="https://drive.google.com/drive/folders/19utaO30_sbrf7mhe56r45HFd3XbirCcv?usp=sharing" target="_blank">pasta 2</a>; Ogro: no bloco 4, junto dos posts)</li>
+<li>☐ <b>Fontes:</b> fonte da Øliver's: <b>Sinkin Sans</b> (secundárias no <a href="https://brand.oliverspizza.com.br" target="_blank">brand.oliverspizza.com.br</a>) · Ogro: no <a href="https://brand.ogrosteaks.com.br" target="_blank">brand.ogrosteaks.com.br</a></li>
+<li>☐ <b>Assets oficiais do filme</b> O Gatola da Cartola (link no bloco 3)</li>
+<li>☐ <b>Arquivos abertos</b> das peças que já existem e vão ser ajustadas (cardápio de vinhos, display do Gatola, artes das cartelas)</li>
+<li>☐ Todos os <b>links de referência</b> desta página abrindo normalmente</li>
+</ul>
+</section>
+
+<section class="card" id="adesivos" style="border:2px solid #2f7a45;opacity:.85">
+<span class="st done">✅ Entregue</span>
+<h2>🏷️ 1. Cartelas de adesivos · Øliver's e Ogro</h2>
+<p>Brinde da <b>Corrida do Futebol Light, Edição Pelé (14/11, Maracanã)</b>, onde as duas marcas participam. As cartelas vão pra área VIP, dentro da ecobag (Øliver's) e junto com o avental (Ogro).</p>
+<ul>
+<li><b>As artes já estão praticamente prontas:</b> foram feitas com IA e seguem junto com esta página.</li>
+<li><b>O que precisamos:</b> renderizar, vetorizar e deixar certinho, com arquivo fechado pra gráfica.</li>
+<li><b>Formato:</b> A5.</li>
+<li><b>Quantidade:</b> 100 cartelas de cada marca.</li>
+</ul>
+</section>
+
+<section class="card" id="vinhos" style="border:2px solid #2f7a45;opacity:.85">
+<span class="st done">✅ Entregue</span>
+<h2>🍷 2. Cardápio de vinhos · Øliver's</h2>
+<p>A arte já existe. Só precisa de um ajuste:</p>
+<ul>
+<li><b>Fonte da descrição dos produtos:</b> ficou muito fina e ilegível na impressão. Trocar a fonte ou engrossar pra ficar legível.</li>
+<li><b>Fonte da Øliver's:</b> Sinkin Sans (secundárias no <a href="https://brand.oliverspizza.com.br" target="_blank">brand.oliverspizza.com.br</a>).</li>
+</ul>
+</section>
+
+<section class="card" id="gatola">
+<span class="st r">Prioridade 3</span><span class="st">Carrossel + banners: se possível, até terça, 10/11</span><span class="st">Motion LED: se possível, até quarta, 11/11</span>
+<h2>🎬 3. Campanha Øliver's × O Gatola da Cartola</h2>
+<p>Motion LED, post carrossel (feed + stories) e banner dos canais de delivery.</p>
+<div class="sub">
+<h3>Contexto</h3>
+<p>A Øliver's é parceira do filme de animação <b>O Gatola da Cartola</b> (<i>The Cat in the Hat</i>). A campanha tem combos especiais com uma <b>caixa interativa pra criança colorir</b>.</p>
+<ul>
+<li><b>Conceito central:</b> O SEGREDO SAIU DA CARTOLA!</li>
+<li><b>Direção criativa:</b> misturar personagens, cenários e elementos oficiais do filme com as pizzas da Øliver's. Comunicação divertida, visualmente impactante e com apelo comercial forte.</li>
+<li><b>Combo:</b> 1 pizza grande salgada + 1 pizza média doce + 1 caixa interativa pra colorir.</li>
+<li><b>Paleta:</b> azul e vermelho do filme. Coisa 1 e Coisa 2 são queridinhos das crianças, vale explorar.</li>
+<li><b>Obrigatório em todas as peças:</b> logos Øliver's + O Gatola da Cartola e o rodapé oficial do filme, legível. Usar apenas elementos oficiais do filme.</li>
+<li><b>Já existem:</b> a caixa (listras azul-turquesa com o desenho pra colorir, foto abaixo), o display de mesa e o panfleto. As peças novas seguem a mesma identidade visual do display.</li>
+</ul>
+</div>
+<div class="sub">
+<h3>Referências e assets</h3>
+<ul>
+<li><b>Assets oficiais liberados pelo filme:</b> <a href="https://espacoz-my.sharepoint.com/:f:/g/personal/lucas_vieira_espacoz_com_br/IgBhJMBnRYASRbyKvmeL3cIpAXOLo_M_VFVQowIUOMWWc60?e=DZCPdK" target="_blank">pasta SharePoint do filme</a></li>
+<li><b>Fotos das pizzas (usar nas peças):</b> <a href="https://drive.google.com/drive/folders/1tv8kgeML7AgbvGDUAB1Xi5B4cdtWxF5C?usp=drive_link" target="_blank">pasta 1</a> · <a href="https://drive.google.com/drive/folders/19utaO30_sbrf7mhe56r45HFd3XbirCcv?usp=sharing" target="_blank">pasta 2</a></li>
+<li><b>Motion do Coyote (referência pro LED):</b> <a href="https://drive.google.com/file/d/1wUZGAxqmrmqp9WOPfSXBMwBgMyqcMGun/view?usp=drive_link" target="_blank">assistir no Drive</a></li>
+<li><b>Referência do display de mesa (campanha anterior, Coyote vs. Acme):</b> <a href="https://drive.google.com/drive/folders/1kn4fir3DLUKfOk0iksH-RDb0Auj6pp3V?usp=drive_link" target="_blank">abrir no Drive</a></li>
+<li><b>Referência do Coyote (arquivo):</b> <a href="https://drive.google.com/file/d/1bhaehLeEncXC9DCW_15vdV09Wwf5wkzQ/view?usp=drive_link" target="_blank">abrir no Drive</a></li>
+</ul>
+<figure class="fig"><img src="caixa-gatola.jpg" alt="Tampa da caixa do Gatola: listras azul-turquesa, ilustração do Gatola em preto e branco pra colorir, textos Pra soltar a imaginação e Divirta-se" loading="lazy"><figcaption><b>Caixa do Gatola, versão final.</b> Listras azul-turquesa, ilustração do Gatola em preto e branco pra criança colorir, "Pra soltar a imaginação" e "Divirta-se".</figcaption></figure>
+<div class="note">A arte do display de mesa já está pronta (só com um ajuste de letra pendente) e é a base da identidade visual das peças novas.</div>
+</div>
+<div class="sub">
+<h3>🎥 Motion LED · ~15 segundos</h3>
+<p class="lead">Se for um tipo de trabalho que você faz. Se possível, até <b>quarta, 11/11</b>.</p>
+<div class="sizes">
+<div class="size"><span class="k">Motion LED</span><b>540 x 1080 px</b><small>vertical · ~15 segundos</small></div>
+</div>
+<p>Mesma pegada do <a href="https://drive.google.com/file/d/1wUZGAxqmrmqp9WOPfSXBMwBgMyqcMGun/view?usp=drive_link" target="_blank">motion do Coyote</a>, usando os assets do filme e as fotos das pizzas.</p>
+<h4>Tela 1</h4>
+<div class="copy">O segredo saiu da Cartola</div>
+<p>Texto sobre o <b>fundo do filme</b> (cenário oficial).</p>
+<h4>Tela 2</h4>
+<p>Imagem do <b>Gatola entrando animado com o combo</b> (pizzas + caixa). Junto, nesta mesma tela:</p>
+<div class="copy">Peça agora os combos especiais<br><span style="font-weight:500">O Gatola da Cartola + Øliver's Pizza</span></div>
+<p>+ <b>QR Code</b> pros pedidos.</p>
+<p class="lead">Mesma estrutura do motion de referência do Coyote, só que mais detalhada.</p>
+</div>
+<div class="sub">
+<h3>📱 Post carrossel da campanha</h3>
+<p class="lead">Se possível, até <b>terça, 10/11</b>.</p>
+<p>Post oficial de lançamento do combo, no Instagram e Facebook, em dois formatos:</p>
+<div class="sizes">
+<div class="size"><span class="k">Feed (carrossel)</span><b>1080 x 1350 px</b><small>4:5</small></div>
+<div class="size"><span class="k">Stories</span><b>1080 x 1920 px</b><small>9:16</small></div>
+</div>
+<p><b>Referências de carrossel:</b></p>
+<ul>
+<li><b>Post do Coyote (campanha anterior):</b> <a href="https://www.instagram.com/p/DcekNJuFTDB/?img_index=2" target="_blank">ver no Instagram</a></li>
+<li><b>Outras referências:</b> <a href="https://drive.google.com/drive/folders/1IRx_Bg8FzVmvYDZyYhMzFBuZf6dBAkcc?usp=sharing" target="_blank">abrir no Drive</a></li>
+</ul>
+<h4>Card 1 · capa</h4>
+<div class="copy">O SEGREDO SAIU DA CARTOLA!<br><span style="font-weight:500">Uma Campanha Especial Øliver's + O Gatola da Cartola</span></div>
+<p>Gatola em destaque, estética de pôster de cinema, com o Gatola aproximado (cabeça + chapéu listrado) e os personagens azuis ao redor.</p>
+<h4>Card 2 · a campanha</h4>
+<div class="copy">Inspirada no universo divertido e imprevisível do Gatola, a Øliver's apresenta combos especiais de O Gatola da Cartola, acompanhados de uma caixa interativa para colorir.</div>
+<p>Pizzas e a caixa interativa (com o desenho em preto e branco pra criança pintar) no cenário do filme.</p>
+<h4>Card 3 · os combos</h4>
+<div class="copy">Escolha seu combo favorito, solte a imaginação e aproveite essa aventura com a Øliver's!</div>
+<p>Apresentação visual dos combos.</p>
+<h4>Card 4 · fechamento</h4>
+<div class="copy">A magia saiu da cartola. Agora só falta chegar na sua casa!</div>
+</div>
+<div class="sub">
+<h3>📣 Banner dos canais de delivery</h3>
+<p class="lead">Se possível, até <b>terça, 10/11</b>.</p>
+<p><b>1 variação de copy</b>, adaptada nos formatos de cada canal: <b>iFood, site próprio (Accon) e 99Food</b>.</p>
+<div class="sizes">
+<div class="size"><span class="k">Site próprio (Accon)</span><b>1600 x 800 px</b><small>banner</small></div>
+<div class="size"><span class="k">99Food</span><b>600 x 600 px</b><small>foto</small></div>
+<div class="size"><span class="k">iFood</span><b>300 x 300 px</b><small>foto</small></div>
+<div class="size"><span class="k">Stories</span><b>1080 x 1920 px</b><small>variação de story</small></div>
+</div>
+<p><b>📁 Referência de como os banners precisam estar:</b> <a href="https://drive.google.com/drive/folders/1EhgH6eS-46jYFgiSyDbl1UnGkCPbE5HE?usp=sharing" target="_blank">abrir no Drive</a></p>
+<div class="copy">O segredo saiu da Cartola.<br><span style="font-weight:500">Combos especiais + uma caixa interativa pra colorir. Peça agora e solte a imaginação.</span></div>
+<ul>
+<li>Combo completo (1 pizza grande salgada + 1 pizza média doce) e a caixa interativa, aberta ou em perspectiva.</li>
+<li>Personagens e cenários oficiais integrados, pizzas em destaque, caixa como diferencial.</li>
+<li>Logos Øliver's + O Gatola da Cartola e rodapé oficial legível.</li>
+<li>CTA com destaque.</li>
+</ul>
+</div>
+</section>
+
+<section class="card" id="ogro-sg">
+<span class="st r">Prioridade 4</span><span class="st">Cartão de retrovisor, ímã e estáticos: se possível, até quinta, 12/11</span><span class="st">Panfleto e giveaway: se possível, até sexta, 13/11</span><span class="st">Inauguração: 20/11</span>
+<h2>🥩 4. Inauguração · Ogro São Gonçalo</h2>
+<p>A Ogro Steaks abre um delivery em São Gonçalo em <b>20/11</b>, com o lançamento do <b>cardápio próprio</b> (cardápio digital) da Ogro. Todas as unidades da Ogro são só delivery: as peças precisam levar a marca pra dentro da casa do cliente e puxar o pedido. Seguir a identidade da Ogro, com carne e produto como protagonistas. Na copy é sempre "o Ogro" / "do Ogro".</p>
+<h3>Impressos</h3>
+<div class="note"><b>🔳 QR code da Ogro</b> pros três impressos (panfleto, cartão de retrovisor e ímã de geladeira): <a href="https://drive.google.com/file/d/10xyCGWaymWl1PoCyYLc4Vjta9kYRbilu/view?usp=sharing" target="_blank">baixar o QR code</a>. Leva pro Linktree da Ogro.</div>
+<div class="note"><b>OBS:</b> o panfleto e o cartão de retrovisor vão pra gráfica e precisam de tempo de produção antes da inauguração (20/11).</div>
+<h4>📄 Panfleto · briefing aprovado · se possível, até sexta, 13/11</h4>
+<ul>
+<li><b>14 x 10 cm</b>, frente e verso, couchê 115g. Arquivo pronto pra gráfica.</li>
+<li>Distribuído nas ruas e enviado junto com os pedidos.</li>
+<li>💡 <b>Referência visual</b> (feita com IA, só uma base, um guia visual): <a href="https://drive.google.com/file/d/1KjkKpfY1v3bqYhwFN0EpmwBHYydRKq-U/view?usp=sharing" target="_blank">referência 1</a> · <a href="https://drive.google.com/file/d/1YjmKOvybNCEtVXR8qbN2TvEog273Dg6o/view?usp=sharing" target="_blank">referência 2</a></li>
+<li>🍔 <b>Fotos dos burgers:</b> <a href="https://drive.google.com/file/d/1BRWYrXS_bYXo4cqkmSlvqQk9WB3vmKRa/view?usp=sharing" target="_blank">Ogro GPT</a> · <a href="https://drive.google.com/file/d/1vfuGc2ABORgGfUTjSgEsO2oN-ZtvevAg/view?usp=sharing" target="_blank">McManis</a></li>
+</ul>
+<p><b>Direção visual</b></p>
+<ul>
+<li>Usar os <b>assets originais da marca</b>: fotos originais dos burgers e a <b>foto original do Jimmy</b>. A referência é só um guia: a ideia é refinar e entregar um panfleto especial pra inauguração de São Gonçalo.</li>
+<li>Fundo com textura de concreto, nunca branco liso.</li>
+<li>Títulos em tipografia bold manual e barras vermelhas tipo carimbo com texto branco.</li>
+<li>Burgers como protagonistas, grandes e apetitosos, com luz quente.</li>
+<li>Mesma família visual do cartão de retrovisor e do ímã, pra parecer um kit de inauguração.</li>
+<li>Leitura rápida: não pode virar folder cheio de texto.</li>
+</ul>
+<h4>Frente</h4>
+<div class="copy"><p style="margin:4px 0"><span class="k">Headline</span><br>O OGRO CHEGOU EM SÃO GONÇALO.</p><p style="margin:4px 0"><span class="k">Subheadline</span><br>O hambúrguer do Jimmy Ogro, agora no delivery de SG.</p><p style="margin:4px 0"><span class="k">Barra carimbo</span><br>SÓ DELIVERY · TODOS OS DIAS, DAS 16H30 ÀS 23H45</p></div>
+<h4>Verso</h4>
+<div class="copy"><p style="margin:4px 0"><span class="k">Headline</span><br>HAMBÚRGUER HONESTO. FEITO DO ZERO NA CHAPA.</p><p style="margin:4px 0"><span class="k">História (com a foto original do Jimmy)</span><br>A Ogro nasceu de um cansaço. O Jimmy não aguentava mais comer hambúrguer ruim no Rio, nem arriscar no delivery e se decepcionar.<br>A resposta foi a mais simples possível: hambúrguer honesto. O simples, bem feito. Sem segredo.</p><p style="margin:4px 0"><span class="k">Destaques na imagem</span><br>McManis, o favorito do Jimmy · Texano · Ogro GPT, o mais pedido</p><p style="margin:4px 0"><span class="k">Bloco de oferta (ticket destacável)</span><br>DE OGRO PRA OGRO: R$10 OFF NO SEU 1º PEDIDO<br>Cupom: OGROSG<br>Escaneie o QR, escolha seu hambúrguer e aplique o cupom no carrinho.</p><p style="margin:4px 0"><span class="k">Letra miúda</span><br>Válido no 1º pedido pelo cardápio próprio do Ogro São Gonçalo, 1 por CPF, não cumulativo. Validade até 20/12/2026.</p><p style="margin:4px 0"><span class="k">QR code</span><br>Perto do bloco de oferta (o mesmo QR do cartão de retrovisor e do ímã).</p><p style="margin:4px 0"><span class="k">Rodapé</span><br>Delivery todos os dias, das 16h30 às 23h45 · ogrosteaks.com.br · @ogro.steaks · Peça pelo cardápio do Ogro, iFood ou 99</p></div>
+<h4>🚗 Cartão de retrovisor (abre e fecha) · briefing aprovado · se possível, até quinta, 12/11</h4>
+<ul>
+<li>Peça de impacto, distribuída nos carros da região. Abre e revela o produto. Arquivo pronto pra gráfica.</li>
+<li>📐 <b>Gabarito:</b> <a href="https://drive.google.com/file/d/1lCVe3ixSQsWXH76fY7ToIXmOs3ZUBrTx/view?usp=sharing" target="_blank">abrir no Drive</a></li>
+<li>💡 <b>Referência de como pensamos</b> (feita com IA, só esboço): <a href="https://drive.google.com/drive/folders/13clO5F5Rgro3x_Jt-b1KB6--j8fGXXzD?usp=drive_link" target="_blank">abrir no Drive</a></li>
+<li>🍔 <b>Fotos dos burgers:</b> <a href="https://drive.google.com/file/d/1BRWYrXS_bYXo4cqkmSlvqQk9WB3vmKRa/view?usp=sharing" target="_blank">Ogro GPT</a> · <a href="https://drive.google.com/file/d/1vfuGc2ABORgGfUTjSgEsO2oN-ZtvevAg/view?usp=sharing" target="_blank">McManis</a></li>
+</ul>
+<p><b>2 variações</b>, trocando burger e frase:</p>
+<h4>Variação 1</h4>
+<div class="copy">DE OGRO PRA OGRO, UMA RECOMPENSA QUE NÃO DECEPCIONA.<br><span style="font-weight:500">Peça agora em SG e aproveite R$10 OFF usando OGROSG</span></div>
+<ul><li>+ QR code</li><li>Burger em destaque (Ogro GPT)</li></ul>
+<h4>Variação 2</h4>
+<div class="copy">O FAVORITO DO JIMMY OGRO CHEGOU EM SÃO GONÇALO!<br><span style="font-weight:500">CONHEÇA A OGRO STEAKS</span></div>
+<ul><li>+ QR code</li><li><b>Foto do Jimmy no meio do cartão</b> e um burger nas pontas (McManis)</li></ul>
+<h4>🧲 Ímã de geladeira · se possível, até quinta, 12/11</h4>
+<ul>
+<li>Ímã padrão, <b>5 x 7 cm</b>. Arquivo pronto pra gráfica.</li>
+</ul>
+<div class="copy">OGRO STEAKS CHEGOU EM SÃO GONÇALO!<br><span style="font-weight:500">[QR CODE]<br>ogrosteaks.com.br · delivery · das 16h30 às 23h45 · @ogro.steaks</span></div>
+<p class="lead">Horário da Ogro São Gonçalo: todos os dias das 16h30 às 23h45 (só na segunda abre às 16h45, por isso no ímã fica "das 16h30 às 23h45").</p>
+<ul>
+<li>💡 <b>Referências:</b> <a href="https://drive.google.com/file/d/1JzJnY5iPqiGO61s2eIgt64JPOqV7vV7J/view?usp=sharing" target="_blank">referência 1</a> · <a href="https://drive.google.com/file/d/1pPv8Q7-5rC9Tp0W70ja6VwXawOWwHjgt/view?usp=drive_link" target="_blank">referência 2</a></li>
+</ul>
+<h3>Criativos estáticos · se possível, até quinta, 12/11 (o do giveaway até sexta, 13/11)</h3>
+<p><b>5 criativos estáticos</b>, cada um nestes formatos:</p>
+<div class="sizes">
+<div class="size"><span class="k">Feed</span><b>1080 x 1350 px</b><small>4:5</small></div>
+<div class="size"><span class="k">Feed</span><b>1080 x 1440 px</b><small>3:4</small></div>
+<div class="size"><span class="k">Feed</span><b>1080 x 1080 px</b><small>1:1</small></div>
+<div class="size"><span class="k">Stories</span><b>1080 x 1920 px</b><small>9:16</small></div>
+</div>
+<p class="lead">Briefing dos 5 posts montado pelo Victor (analista da Ogro). As dúvidas desses criativos podem ir direto pra ele.</p>
+<div class="sub">
+<h4>Post 1 · Reconhecimento e descoberta 1 · autoridade do Jimmy Ogro</h4>
+<ul>
+<li><b>Produto protagonista:</b> McManis, com o Jimmy Ogro</li>
+<li><b>Objetivo:</b> Anunciar a chegada em São Gonçalo com o peso da imagem do Jimmy apresentando a criação mais famosa dele, levando tráfego pro link da bio.</li>
+<li><b>Direção visual:</b> Fundo em textura de concreto (#C8C0B8), tipografia em preto (#1A1A1A) e tarja em vermelho Ogro (#8B1A1A). Foto do Jimmy segurando o McManis em primeiro plano.</li>
+<li>📸 <b>Fotos:</b> McManis <a href="https://drive.google.com/file/d/10QTNXwFWHLioN8K8M27Xg6iOqBAzk28C/view?usp=sharing" target="_blank">com o Jimmy Ogro</a> · <a href="https://drive.google.com/file/d/154JPl07-vqLDyDqJm09ITBqc_UDGWKdW/view?usp=sharing" target="_blank">isolado 1</a> · <a href="https://drive.google.com/file/d/1cZUkkAG5g95x0x14_vesoBR_yREvOA2o/view?usp=sharing" target="_blank">isolado 2</a></li>
+<li><b>Feed (4:5, 3:4, 1:1):</b> composição centralizada com rodapé fixo.</li>
+<li><b>Stories (9:16):</b> headline no terço superior; terço inferior reservado pra figurinha de link ("Ver Cardápio Próprio").</li>
+</ul>
+<div class="copy"><p style="margin:4px 0"><span class="k">Topo</span><br>SÃO GONÇALO · A PARTIR DE 20/11</p><p style="margin:4px 0"><span class="k">Headline</span><br>O FAVORITO DO JIMMY OGRO ESTÁ CHEGANDO EM SÃO GONÇALO.</p><p style="margin:4px 0"><span class="k">Subheadline</span><br>A recompensa que não decepciona, agora no seu delivery.</p><p style="margin:4px 0"><span class="k">Rodapé / CTA nos stories</span><br>Conheça o cardápio próprio no link da bio · @ogro.steaks</p></div>
+</div>
+<div class="sub">
+<h4>Post 2 · Giveaway oficial · alcance local</h4>
+<ul>
+<li><b>Produto protagonista:</b> Combo McManis</li>
+<li><b>Objetivo:</b> Multiplicar o alcance orgânico em São Gonçalo com marcação de amigos e iniciar conversa no direct.</li>
+<li><b>Direção visual:</b> Foto do Combo McManis no centro, sobre fundo preto (#1A1A1A) com bordas em textura de concreto. Destaques em vermelho (#B22222) e branco (#FFFFFF).</li>
+<li>📸 <b>Fotos:</b> <a href="https://drive.google.com/file/d/15JQIpGWMBOooffoq2SQ5fYzia20c5ri1/view?usp=sharing" target="_blank">Combo McManis</a> · <a href="https://drive.google.com/file/d/1GqwuRmYKhMx8j9G7_KN-_IudL1fUJtYw/view?usp=sharing" target="_blank">silhueta do Jimmy</a></li>
+<li>💡 <b>Ideia:</b> dá pra brincar com a silhueta do Jimmy junto do Combo McManis nessa peça, numa pegada como <a href="https://pin.it/1qCbxLZd4" target="_blank">esta referência</a>, com fundo vermelho/escuro.</li>
+<li><b>Feed (4:5, 3:4, 1:1):</b> peça única com o combo centralizado e o bloco de regras no rodapé.</li>
+<li><b>Stories (9:16):</b> chamada visual apontando pro post oficial do feed ("Toque aqui pra comentar no post oficial").</li>
+</ul>
+<div class="copy"><p style="margin:4px 0"><span class="k">Acima da headline (menor)</span><br>BURGER DE PRESENTE PRA VOCÊ! | GIVEAWAY SÃO GONÇALO</p><p style="margin:4px 0"><span class="k">Headline</span><br>5 SORTUDOS GANHARÃO UM COMBO McMANIS EM COMEMORAÇÃO À INAUGURAÇÃO DO OGRO SÃO GONÇALO!</p><p style="margin:4px 0"><span class="k">Menor / CTA</span><br>Comente aqui marcando um amigo e receba no direct as instruções pra desbloquear seu combo no dia da inauguração.</p><p style="margin:4px 0"><span class="k">Info / rodapé</span><br>Válido para entregas em: Boa Vista, Mutuá, Antonina, Estrela do Norte, Mutondo, Trindade, Luiz Caçador, Alcântara, Galo Branco, Colubandê, Santa Catarina, Barro Vermelho, Paraíso, Parada 40, Zé Garoto, Camarão, Porto da Brasilândia, Pedra, Gradim, Madama e Porto Novo · Consulte o regulamento na legenda.</p></div>
+</div>
+<div class="sub">
+<h4>Post 3 · Reconhecimento e descoberta 2 · food porn + "EU QUERO"</h4>
+<ul>
+<li><b>Produto protagonista:</b> Texano e Ogrostela</li>
+<li><b>Objetivo:</b> Despertar fome com dois clássicos da casa e converter o desejo em comentários com a palavra-chave EU QUERO.</li>
+<li><b>Direção visual:</b> Fundo preto (#1A1A1A) com iluminação dramática: o defumado do Texano de um lado e a suculência do Ogrostela do outro. Labels em kraft (#C4A46C) e box de mistério em vermelho (#B22222).</li>
+<li>📸 <b>Fotos:</b> <a href="https://drive.google.com/file/d/1nOHeugkVZdLn70t1ByPegB_BN1dVstR-/view?usp=sharing" target="_blank">Texano</a> · <a href="https://drive.google.com/file/d/1oiFEt11qVhwzsaEr0ox1sGW_tX4LkpCK/view?usp=sharing" target="_blank">Ogrostela</a></li>
+<li><b>Feed (4:5, 3:4, 1:1):</b> Texano e Ogrostela lado a lado, com o box de mistério em destaque.</li>
+<li><b>Stories (9:16):</b> vertical (Texano em cima, Ogrostela embaixo) + espaço pra enquete ou resposta rápida "EU QUERO".</li>
+</ul>
+<div class="copy"><p style="margin:4px 0"><span class="k">Topo</span><br>DELIVERY SÃO GONÇALO · A PARTIR DE 20/11</p><p style="margin:4px 0"><span class="k">Headline</span><br>CARNE ALTA. QUEIJO SEM MISÉRIA. ZERO DESCULPA.</p><p style="margin:4px 0"><span class="k">Labels de produto</span><br>TEXANO & OGROSTELA</p><p style="margin:4px 0"><span class="k">Box de mistério / CTA</span><br>Quer um presente secreto na inauguração? Comente EU QUERO que a gente te manda no direct. 👇</p><p style="margin:4px 0"><span class="k">Rodapé</span><br>Veja todos os clássicos no cardápio próprio (link da bio).</p></div>
+</div>
+<div class="sub">
+<h4>Post 4 · Lançamento do cardápio próprio + cupom secreto</h4>
+<ul>
+<li><b>Produto protagonista:</b> Ogro GPT</li>
+<li><b>Objetivo:</b> Apresentar o canal próprio de pedidos do Ogro, puxar cliques pro link da bio e gerar comentários na véspera da abertura.</li>
+<li><b>Direção visual:</b> Mockup de smartphone no centro com a interface do novo cardápio digital, e o Ogro GPT saltando pra fora da tela em primeiro plano. Fundo preto (#1A1A1A), tags em vermelho Ogro (#8B1A1A) e selo em kraft (#C4A46C).</li>
+<li>📸 <b>Foto:</b> <a href="https://drive.google.com/file/d/1dRwy9eeAB-sxcEnHQsE7PAzmZVVlbgTO/view?usp=sharing" target="_blank">Ogro GPT</a></li>
+<li><b>Feed (4:5, 3:4, 1:1):</b> mockup central com o Ogro GPT em destaque e os bullets de benefício abaixo.</li>
+<li><b>Stories (9:16):</b> área destacada no terço inferior pro sticker de link (ogrosteaks.com.br).</li>
+</ul>
+<div class="copy"><p style="margin:4px 0"><span class="k">Topo (tag)</span><br>A PARTIR DE 20/11 EM SÃO GONÇALO</p><p style="margin:4px 0"><span class="k">Headline</span><br>NOVO CARDÁPIO DIGITAL DO OGRO: PEÇA DIRETO, SEM FILA E SEM APP.</p><p style="margin:4px 0"><span class="k">Label no burger</span><br>OGRO GPT</p><p style="margin:4px 0"><span class="k">Bullets</span><br>Direto no navegador pelo link da bio · Seu burger chega mais rápido e quentinho em casa</p><p style="margin:4px 0"><span class="k">CTA de comentário (destaque)</span><br>Comente CARDÁPIO pra receber no direct um cupom exclusivo de inauguração!</p></div>
+</div>
+<div class="sub">
+<h4>Post 5 · Reconhecimento e descoberta 3 · é hoje, inauguração</h4>
+<ul>
+<li><b>Produto protagonista:</b> Hiper McManis</li>
+<li><b>Objetivo:</b> Anunciar que o delivery está aberto em São Gonçalo com o visual colossal do Hiper McManis, convertendo pedidos no link da bio.</li>
+<li><b>Direção visual:</b> Close extremo do Hiper McManis (camada dupla de carne, muito queijo derretendo) ocupando quase todo o quadro, sobre fundo preto (#1A1A1A). Tarja em vermelho (#B22222) no topo: "JÁ ESTAMOS ON!".</li>
+<li>📸 <b>Foto:</b> <a href="https://drive.google.com/file/d/1klrCGDgLJEGsju_Pjh2KH5bX3DkbKprX/view?usp=sharing" target="_blank">Hiper McManis</a></li>
+<li><b>Feed (4:5, 3:4, 1:1):</b> tarja "JÁ ESTAMOS ON" no topo, Hiper McManis gigante no centro e box de CTA duplo no rodapé.</li>
+<li><b>Stories (9:16):</b> destaque máximo pro sticker "PEDIR AGORA NO CARDÁPIO PRÓPRIO".</li>
+</ul>
+<div class="copy"><p style="margin:4px 0"><span class="k">Topo (tarja)</span><br>JÁ ESTAMOS ON · SÃO GONÇALO</p><p style="margin:4px 0"><span class="k">Headline</span><br>O OGRO CHEGOU PRA INVADIR A SUA CASA.</p><p style="margin:4px 0"><span class="k">Label no burger</span><br>HIPER McMANIS</p><p style="margin:4px 0"><span class="k">Subheadline</span><br>De Ogro pra Ogro: a recompensa que não decepciona já está saindo na chapa.</p><p style="margin:4px 0"><span class="k">Box de CTA duplo</span><br>Peça agora no cardápio próprio (link na bio) · Quer cupom de inauguração? Comente EU QUERO que mandamos na DM!</p></div>
+</div>
+<h4>📸 Fotos dos produtos (alta resolução)</h4>
+<ul>
+<li><b>McManis:</b> <a href="https://drive.google.com/file/d/154JPl07-vqLDyDqJm09ITBqc_UDGWKdW/view?usp=sharing" target="_blank">isolado 1</a> · <a href="https://drive.google.com/file/d/1cZUkkAG5g95x0x14_vesoBR_yREvOA2o/view?usp=sharing" target="_blank">isolado 2</a> · <a href="https://drive.google.com/file/d/10QTNXwFWHLioN8K8M27Xg6iOqBAzk28C/view?usp=sharing" target="_blank">com o Jimmy Ogro</a></li>
+<li><b>Combo McManis</b> (giveaway): <a href="https://drive.google.com/file/d/15JQIpGWMBOooffoq2SQ5fYzia20c5ri1/view?usp=sharing" target="_blank">abrir</a></li>
+<li><b>Silhueta do Jimmy:</b> <a href="https://drive.google.com/file/d/1GqwuRmYKhMx8j9G7_KN-_IudL1fUJtYw/view?usp=sharing" target="_blank">abrir</a> · dá pra brincar com uma referência como <a href="https://pin.it/1qCbxLZd4" target="_blank">esta</a>, com fundo vermelho/escuro (sugestão: usar no post do giveaway, com o Combo McManis)</li>
+<li><b>Texano:</b> <a href="https://drive.google.com/file/d/1nOHeugkVZdLn70t1ByPegB_BN1dVstR-/view?usp=sharing" target="_blank">abrir</a></li>
+<li><b>Ogrostela:</b> <a href="https://drive.google.com/file/d/1oiFEt11qVhwzsaEr0ox1sGW_tX4LkpCK/view?usp=sharing" target="_blank">abrir</a></li>
+<li><b>Ogro GPT:</b> <a href="https://drive.google.com/file/d/1dRwy9eeAB-sxcEnHQsE7PAzmZVVlbgTO/view?usp=sharing" target="_blank">abrir</a></li>
+<li><b>Hiper McManis:</b> <a href="https://drive.google.com/file/d/1klrCGDgLJEGsju_Pjh2KH5bX3DkbKprX/view?usp=sharing" target="_blank">abrir</a></li>
+</ul>
+</section>
+
+<p class="lead" style="text-align:center;margin-top:28px">Grupo ØLV · Comunicação · novembro/2026</p>
+</div>
+</body>
+</html>
