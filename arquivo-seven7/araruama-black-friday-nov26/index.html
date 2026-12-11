@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Araruama · Black Friday</title>
+<meta name="description" content="Resumo das campanhas de fim de novembro de Øliver's Pizza e Temakeria Universitária para o time de marketing de Araruama.">
+<meta name="robots" content="noindex">
+<style>
+:root{
+ --ground:#F3EEE2;--raised:#FBF8F1;--raised-2:#F1EADB;--ink:#1D1D1B;--ink-soft:#4E4A40;--ink-faint:#7D776A;
+ --line:#DDD4C0;--line-soft:#E8E1D0;
+ --accent:#195643;--accent-bg:#1956431a;--accent-soft:#19564355;
+ --red:#D82116;--red-bg:#D821161a;--warn:#A8621A;--warn-bg:#A8621A1a;
+ --shadow:0 1px 2px #1d1d1b10,0 8px 24px -12px #1d1d1b24;
+ --serif:Georgia,'Times New Roman',serif;
+ --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --ground:#10130F;--raised:#181C17;--raised-2:#1F241E;--ink:#EFEADD;--ink-soft:#C3BCA9;--ink-faint:#8C8676;
+ --line:#2E342C;--line-soft:#232822;
+ --accent:#5FB596;--accent-bg:#5FB5961c;--accent-soft:#5FB59655;
+ --red:#F0675D;--red-bg:#F0675D1c;--warn:#E0A560;--warn-bg:#E0A5601c;
+ --shadow:0 1px 2px #0000004d,0 10px 30px -14px #00000080;}}
+:root[data-theme="dark"]{
+ --ground:#10130F;--raised:#181C17;--raised-2:#1F241E;--ink:#EFEADD;--ink-soft:#C3BCA9;--ink-faint:#8C8676;
+ --line:#2E342C;--line-soft:#232822;
+ --accent:#5FB596;--accent-bg:#5FB5961c;--accent-soft:#5FB59655;
+ --red:#F0675D;--red-bg:#F0675D1c;--warn:#E0A560;--warn-bg:#E0A5601c;
+ --shadow:0 1px 2px #0000004d,0 10px 30px -14px #00000080;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);line-height:1.62;-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+@media (min-width:600px){.wrap{padding:0 22px}}
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--ground) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;gap:12px}
+.brandmark{font-family:var(--serif);font-weight:700;font-size:15px;display:flex;align-items:center;gap:8px}
+.brandmark .sw{width:10px;height:10px;border-radius:999px;background:var(--accent)}
+.toggle{border:1px solid var(--line);background:var(--raised);color:var(--ink-soft);font:12px var(--sans);padding:6px 12px;border-radius:999px;cursor:pointer}
+.toggle:focus-visible,.copy:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav.jump a{font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;background:var(--raised);border:1px solid var(--line);border-radius:999px;padding:6px 13px}
+nav.jump a:hover{border-color:var(--accent)}
+.hero{padding:56px 0 40px;border-bottom:1px solid var(--line-soft)}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:clamp(38px,8.5vw,68px);line-height:1;margin:14px 0 14px;letter-spacing:-.02em;text-wrap:balance}
+.hero h1 .em{color:var(--red)}
+.lede{font-size:clamp(16px,2.3vw,19px);color:var(--ink-soft);max-width:58ch;margin:0}
+.spokes{margin-top:22px;display:flex;gap:12px;align-items:flex-start;background:var(--raised);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14.5px;color:var(--ink-soft);max-width:560px}
+.spokes b{color:var(--ink);display:block}
+a.spokes{text-decoration:none;border:2px solid var(--accent-soft);transition:border-color .15s}
+a.spokes:hover{border-color:var(--accent)}
+a.spokes:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a.spokes .go{margin-left:auto;font-weight:700;color:var(--accent);font-size:18px}
+section{padding:44px 0;border-bottom:1px solid var(--line-soft)}
+.sechead{display:flex;align-items:center;gap:13px;margin:0 0 6px}
+.num{font-family:var(--serif);font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-bg);border:1px solid var(--accent-soft);width:30px;height:30px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+h2{font-family:var(--serif);font-size:clamp(25px,4.6vw,34px);line-height:1.08;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.subhead{color:var(--ink-soft);font-size:15px;margin:4px 0 20px;max-width:64ch}
+.facts{background:var(--raised);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:6px 20px;margin-bottom:18px}
+.facts dl{margin:0;display:grid;grid-template-columns:1fr}
+.facts .row{display:grid;grid-template-columns:1fr;gap:2px;padding:12px 0;border-bottom:1px solid var(--line-soft)}
+.facts .row:last-child{border-bottom:none}
+@media (min-width:600px){.facts .row{grid-template-columns:150px 1fr;gap:16px}}
+.facts dt{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);font-weight:700;padding-top:3px}
+.facts dd{margin:0;font-size:15px;color:var(--ink-soft)}
+.facts dd strong{color:var(--ink)}
+.facts ul{margin:4px 0 0;padding-left:18px}
+.facts li{margin:3px 0}
+.price{font-weight:800;color:var(--red);white-space:nowrap}
+.tbd{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--warn);background:var(--warn-bg);border:1px dashed var(--warn);padding:2px 10px;border-radius:999px;white-space:nowrap}
+.tscroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin-bottom:18px;background:var(--raised);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+thead th{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-faint);background:var(--raised-2)}
+tbody tr:last-child td{border-bottom:none}
+td.brand{font-weight:700;color:var(--ink);white-space:nowrap}
+tbody td{color:var(--ink-soft)}
+td ul{margin:0;padding-left:16px}
+.pauta{border:2px solid var(--accent-soft);border-radius:16px;background:var(--raised);overflow:hidden;box-shadow:var(--shadow)}
+.pauta .phead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;background:var(--accent-bg);border-bottom:1px solid var(--accent-soft)}
+.pauta .plabel{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:var(--accent)}
+.copy{font:600 12px var(--sans);color:var(--accent);background:var(--raised);border:1px solid var(--accent-soft);border-radius:999px;padding:5px 12px;cursor:pointer}
+.pauta .pbody{padding:18px 20px 20px}
+.pauta h3{font-family:var(--serif);font-size:clamp(20px,3.4vw,25px);line-height:1.2;margin:0 0 8px;text-wrap:balance}
+.pauta .fina{font-style:italic;color:var(--ink-soft);margin:0 0 14px;font-size:15.5px}
+.pauta p{margin:0 0 12px;font-size:15px;color:var(--ink)}
+.pauta p:last-child{margin-bottom:0}
+.note{display:flex;gap:10px;align-items:flex-start;background:var(--warn-bg);border-left:3px solid var(--warn);border-radius:0 10px 10px 0;padding:11px 14px;font-size:14px;color:var(--ink-soft);margin-top:16px}
+.week{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:640px){.week{grid-template-columns:1fr 1fr}}
+.day{background:var(--raised);border:1px solid var(--line);border-radius:14px;padding:13px 16px}
+.day .d{font-family:var(--serif);font-weight:700;font-size:18px}
+.day .t{font-size:14px;color:var(--ink-soft)}
+.handles{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:600px){.handles{grid-template-columns:1fr 1fr}}
+.handle{background:var(--raised);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:14.5px;color:var(--ink-soft)}
+.handle b{display:block;color:var(--ink)}
+.handle a{color:var(--accent);font-weight:600;text-decoration:none}
+footer{padding:34px 0 56px;font-size:13px;color:var(--ink-faint)}
+@media print{.topbar{position:static}.toggle,.copy,nav.jump{display:none}section,.pauta,.facts{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+ <div class="brandmark"><span class="sw"></span>Grupo ROB · Araruama</div>
+ <button class="toggle" id="tt" type="button" aria-label="Alternar tema claro e escuro">◐ Tema</button>
+</div></div>
+
+<header class="hero"><div class="wrap">
+ <div class="eyebrow">Para o time de marketing de Araruama · fim de novembro 2026</div>
+ <h1>Øliver's e Temakeria na <span class="em">Black Friday</span>.</h1>
+ <p class="lede">O que entra no ar até o começo de dezembro e como orientar os criativos.</p>
+ <a class="spokes drive" href="https://drive.google.com/drive/folders/1_qlUAv4mwWBEmMTEyhdiVPb7da297jjA" target="_blank" rel="noopener"><span aria-hidden="true">📁</span><div><b>Mídias aprovadas</b>Banners do Gatola, fotos dos combos e foto do Big Hot de Salmão. Clique para abrir a pasta no Google Drive.</div><span class="go" aria-hidden="true">↗</span></a>
+</div></header>
+
+<main>
+<section id="semana"><div class="wrap">
+ <div class="sechead"><span class="num">1</span><h2>A semana</h2></div>
+ <div class="week" style="margin-top:16px">
+  <div class="day"><div class="d">Até 05/12</div><div class="t">Øliver's · Gatola na Cartola</div></div>
+  <div class="day"><div class="d">25 e 26/11</div><div class="t">Aquecimento: avisar que na sexta libera a promo exclusiva no cardápio próprio</div></div>
+  <div class="day"><div class="d">27/11 · sexta</div><div class="t">Black Friday no cardápio próprio: post e stories com a promo no ar</div></div>
+  <div class="day"><div class="d">27 e 28/11</div><div class="t">Ação do Grupo ROB no iFood (Øliver's, Temakeria e Ogro)</div></div>
+  <div class="day"><div class="d">30/11 · segunda</div><div class="t">Cyber Monday <span class="tbd">⏳ a confirmar</span></div></div>
+ </div>
+</div></section>
+
+<section id="olivers"><div class="wrap">
+ <div class="sechead"><span class="num">2</span><h2>Øliver's Pizza</h2></div>
+ <div class="facts"><dl>
+  <div class="row"><dt>Gatola na Cartola</dt><dd>De <strong>19/11 a 05/12</strong>. Conceito: <strong>"O segredo saiu da cartola. Dessa vez, em forma de pizza."</strong>
+   <ul><li>3 Gigantes: ½ Calabresa com Cebola Roxa + ½ Frango com Requeijão · ½ Marie + ½ 4 Queijos · ½ Pepperoni + ½ Calabresa com Cebola Roxa com <strong>1 pequena de Banana na Neve de brinde</strong></li>
+   <li>Caixa interativa toda em preto e branco, pra criança colorir</li>
+   <li>Delivery: combo na caixa + panfleto do filme · Salão: display de mesa, e o combo pedido no salão também leva a caixa</li></ul></dd></div>
+  <div class="row"><dt>Black Friday 27/11</dt><dd>Pizza <strong>½ Muçarela + ½ Calabresa com Cebola Roxa</strong> por <span class="price">R$ 19,90</span>, só no cardápio próprio. Quantidade limitada por unidade e pedido mínimo do canal.</dd></div>
+  <div class="row"><dt>iFood 27 e 28/11</dt><dd><strong>2 por 1</strong>: Muçarela Média por <span class="price">R$ 68,90</span>
+   <ul><li>25%: Calabresa com Cebola Roxa Grande, O Poderoso Combão, Combo Love Sessions, Marguerita Grande</li><li>35%: Muçarela Média, Marguerita Média, Nutella Pequena</li></ul></dd></div>
+  <div class="row"><dt>Em definição</dt><dd><span class="tbd">⏳ Ação no salão</span> <span class="tbd">⏳ Cyber Monday</span></dd></div>
+ </dl></div>
+</div></section>
+
+<section id="temakeria"><div class="wrap">
+ <div class="sechead"><span class="num">3</span><h2>Temakeria Universitária</h2></div>
+ <div class="facts"><dl>
+  <div class="row"><dt>Black Friday 27/11</dt><dd><strong>Big Hot de Salmão</strong> por <span class="price">R$ 24,90</span>, só no cardápio próprio, com pedido mínimo do canal.</dd></div>
+  <div class="row"><dt>iFood 27 e 28/11</dt><dd><strong>2 por 1</strong> no Temaki Salmão Completo
+   <ul><li>Temaki Salmão Completo + 10 Hot Rolls</li><li>Hot Day: Big Hot Roll de Salmão + Burger de Salmão</li><li>Combo 1 (2 temakis + 16 peças)</li><li>80 Hot Philadelphia</li><li>Big Hot de Salmão</li></ul></dd></div>
+  <div class="row"><dt>Em definição</dt><dd><span class="tbd">⏳ Cyber Monday</span></dd></div>
+ </dl></div>
+</div></section>
+
+<section id="criativos"><div class="wrap">
+ <div class="sechead"><span class="num">4</span><h2>Para os criativos da Øliver's</h2></div>
+ <div class="facts"><dl>
+  <div class="row"><dt>Cardápio próprio</dt><dd>O destaque da Black Friday é o <strong>canal próprio</strong>: preço na tela, produto grande, fundo preto. Divulgar o <strong>preço direto</strong> (R$ 19,90), não "% de desconto".</dd></div>
+  <div class="row"><dt>iFood</dt><dd>Posts e stories sobre o iFood <strong>só a partir de 27/11</strong>. Até lá, o aquecimento é do cardápio próprio.</dd></div>
+  <div class="row"><dt>Gatola</dt><dd>Usar só as peças e fotos aprovadas da pasta. Não prometer ingresso de cinema. Na semana da Black Friday, o Gatola fica mais nos stories.</dd></div>
+  <div class="row"><dt>Regras</dt><dd>Sempre citar <strong>"pedido mínimo"</strong> e, na Øliver's, <strong>"quantidade limitada"</strong>. Todo conteúdo aprovado antes de subir.</dd></div>
+ </dl></div>
+ <div class="note"><span aria-hidden="true">📌</span><div>Salão da Øliver's e Cyber Monday ainda estão em definição. Assim que fecharem, a gente avisa no grupo.</div></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Marketing · Grupo ROB · atualizado em 23/11/2026</div></footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('tt');
+function c(){var a=r.getAttribute('data-theme');if(a)return a;return matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+b.addEventListener('click',function(){r.setAttribute('data-theme',c()==='dark'?'light':'dark');});})();
+</script>
+</body>
+</html>
